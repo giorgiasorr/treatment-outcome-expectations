@@ -1,0 +1,22 @@
+{
+  "run_id": "exp_v1_20260706_152853",
+  "n_samples": 998,
+  "n_failed": 4,
+  "success_rate": 0.9960079840319361,
+  "test_mode": false,
+  "random_seed": 42,
+  "strategy_seeds": {
+    "controlled": 1,
+    "fewshot": 2,
+    "zeroshot": 3
+  },
+  "python_seeded": true,
+  "model_name": "qwen2.5:7b-instruct",
+  "generation_params": {
+    "temperature": 0.4,
+    "top_p": 0.9,
+    "repeat_penalty": 1.1,
+    "num_ctx": 8192
+  },
+  "timestamp": "2026-07-06 18:30:05"
+}

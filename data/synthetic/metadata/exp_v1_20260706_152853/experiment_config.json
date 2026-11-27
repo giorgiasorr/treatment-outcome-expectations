@@ -1,0 +1,10 @@
+{
+  "test_mode": false,
+  "strategy_split": {
+    "controlled": 334,
+    "fewshot": 334,
+    "zeroshot": 334
+  },
+  "seed": 42,
+  "model": "qwen2.5:7b-instruct"
+}

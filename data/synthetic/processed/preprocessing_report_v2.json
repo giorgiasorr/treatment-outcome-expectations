@@ -1,0 +1,57 @@
+{
+    "dataset_version": "v2",
+    "creation_time": "2026-07-07T01:00:31.037743",
+    "source_file": "data\\synthetic\\raw\\exp_v1_20260706_152853\\raw_dataset.jsonl",
+    "dataset_hash": "af49992aca32e6aa0c9dddc34c84461a2c3f2401aa7ec171004690540fee1d96",
+    "statistics": {
+        "generated_posts": 998,
+        "flattened_expectations": 1282,
+        "valid_expectations": 1281,
+        "rejected_rows": 1,
+        "duplicates_removed": 0,
+        "final_dataset_size": 1281
+    },
+    "label_distribution": {
+        "outcome_type": {
+            "positive": 709,
+            "neutral": 316,
+            "negative": 256
+        },
+        "certainty": {
+            "medium": 718,
+            "low": 412,
+            "high": 151
+        },
+        "temporal": {
+            "prospective": 1041,
+            "retrospective": 240
+        },
+        "source": {
+            "not_specified": 663,
+            "personal": 338,
+            "social": 120,
+            "professional": 62,
+            "media": 53,
+            "self_efficacy": 45
+        }
+    },
+    "strategy_distribution": {
+        "zeroshot": 483,
+        "controlled": 410,
+        "fewshot": 388
+    },
+    "subreddit_distribution": {
+        "ptsd": 124,
+        "cancer": 124,
+        "chronicillness": 123,
+        "askdocs": 115,
+        "healthanxiety": 112,
+        "anxiety": 110,
+        "medical_advice": 102,
+        "depression": 101,
+        "mentalhealth": 100,
+        "diabetes": 96,
+        "bipolarreddit": 89,
+        "pcos": 85
+    }
+}

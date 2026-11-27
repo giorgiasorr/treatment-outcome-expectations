@@ -1,0 +1,1001 @@
+post_id,subreddit,strategy,post_text,expectation_text,outcome_type,certainty,temporal,source,dataset_type,input_text
+e1dc36d8-56a3-469c-9fe0-1f82047b41d7,healthanxiety,controlled,"I’ve been struggling with panic attacks for months, and my therapist suggested trying exposure therapy. I really hope it helps me face my fears without feeling overwhelmed, but I’m not sure if this will work for me like it did for my friend.",I really hope it helps me face my fears without feeling overwhelmed,positive,medium,prospective,social,synthetic,"POST:
+I’ve been struggling with panic attacks for months, and my therapist suggested trying exposure therapy. I really hope it helps me face my fears without feeling overwhelmed, but I’m not sure if this will work for me like it did for my friend.
+
+EXPECTATION:
+I really hope it helps me face my fears without feeling overwhelmed"
+e1dc36d8-56a3-469c-9fe0-1f82047b41d7,healthanxiety,controlled,"I’ve been struggling with panic attacks for months, and my therapist suggested trying exposure therapy. I really hope it helps me face my fears without feeling overwhelmed, but I’m not sure if this will work for me like it did for my friend.",but I’m not sure if this will work for me like it did for my friend,neutral,low,prospective,social,synthetic,"POST:
+I’ve been struggling with panic attacks for months, and my therapist suggested trying exposure therapy. I really hope it helps me face my fears without feeling overwhelmed, but I’m not sure if this will work for me like it did for my friend.
+
+EXPECTATION:
+but I’m not sure if this will work for me like it did for my friend"
+9996a252-12de-4a14-bba9-bb498d82c32f,diabetes,controlled,"My friend said insulin pump therapy might make my blood sugar more stable, and I’m really hoping it will. I’ve been struggling a lot lately with unpredictable highs and lows despite trying different medications and basal rates. Fingers crossed this helps me have better control over my diabetes management.",I’m really hoping it will,positive,medium,prospective,social,synthetic,"POST:
+My friend said insulin pump therapy might make my blood sugar more stable, and I’m really hoping it will. I’ve been struggling a lot lately with unpredictable highs and lows despite trying different medications and basal rates. Fingers crossed this helps me have better control over my diabetes management.
+
+EXPECTATION:
+I’m really hoping it will"
+df0563a2-01fb-45f1-864d-0ec9eea7f33d,medical_advice,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure it’s really helping. My friend said that some people don’t notice much change, so I hope it starts to work soon. It’s hard to tell if the medication is just not effective or if I need a higher dose.",I’m not sure it’s really helping,negative,low,retrospective,personal,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure it’s really helping. My friend said that some people don’t notice much change, so I hope it starts to work soon. It’s hard to tell if the medication is just not effective or if I need a higher dose.
+
+EXPECTATION:
+I’m not sure it’s really helping"
+df0563a2-01fb-45f1-864d-0ec9eea7f33d,medical_advice,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure it’s really helping. My friend said that some people don’t notice much change, so I hope it starts to work soon. It’s hard to tell if the medication is just not effective or if I need a higher dose.",I hope it starts to work soon,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure it’s really helping. My friend said that some people don’t notice much change, so I hope it starts to work soon. It’s hard to tell if the medication is just not effective or if I need a higher dose.
+
+EXPECTATION:
+I hope it starts to work soon"
+fba85766-ff44-4a2c-9251-b0bdb6b86edf,cancer,controlled,"I started chemo last month, and I was really hoping it would shrink the tumor. But after two cycles, there hasn't been much change at all. I'm starting to wonder if it's even helping.","But after two cycles, there hasn't been much change at all. I'm starting to wonder if it's even helping",negative,medium,retrospective,personal,synthetic,"POST:
+I started chemo last month, and I was really hoping it would shrink the tumor. But after two cycles, there hasn't been much change at all. I'm starting to wonder if it's even helping.
+
+EXPECTATION:
+But after two cycles, there hasn't been much change at all. I'm starting to wonder if it's even helping"
+ad16a590-b0e2-4218-ba26-79776d7b4498,chronicillness,controlled,"I’ve been reading a lot of articles online about how insulin can help manage type 2 diabetes, and I’m not sure if it will work for me. My doctor prescribed it, but the forums say some people have trouble with side effects like low blood sugar. Hopefully this helps without any major issues.",I’m not sure if it will work for me,neutral,low,prospective,media,synthetic,"POST:
+I’ve been reading a lot of articles online about how insulin can help manage type 2 diabetes, and I’m not sure if it will work for me. My doctor prescribed it, but the forums say some people have trouble with side effects like low blood sugar. Hopefully this helps without any major issues.
+
+EXPECTATION:
+I’m not sure if it will work for me"
+ad16a590-b0e2-4218-ba26-79776d7b4498,chronicillness,controlled,"I’ve been reading a lot of articles online about how insulin can help manage type 2 diabetes, and I’m not sure if it will work for me. My doctor prescribed it, but the forums say some people have trouble with side effects like low blood sugar. Hopefully this helps without any major issues.",Hopefully this helps without any major issues,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been reading a lot of articles online about how insulin can help manage type 2 diabetes, and I’m not sure if it will work for me. My doctor prescribed it, but the forums say some people have trouble with side effects like low blood sugar. Hopefully this helps without any major issues.
+
+EXPECTATION:
+Hopefully this helps without any major issues"
+503281ce-f92b-4035-84cd-55bcf999ff05,bipolarreddit,controlled,"I've been dealing with bipolar disorder for a while now, and I really hope that adding lamotrigine to my treatment plan will stabilize my moods. My last episode was so intense that I feel like I need something more robust to keep me on track. Fingers crossed this works out better than the last few medications I tried.",I really hope that adding lamotrigine to my treatment plan will stabilize my moods,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with bipolar disorder for a while now, and I really hope that adding lamotrigine to my treatment plan will stabilize my moods. My last episode was so intense that I feel like I need something more robust to keep me on track. Fingers crossed this works out better than the last few medications I tried.
+
+EXPECTATION:
+I really hope that adding lamotrigine to my treatment plan will stabilize my moods"
+f7015213-8fb9-4781-8c31-1c2de9bd6840,healthanxiety,controlled,"I've been hearing from my friends that CBT can really help manage health anxiety, and I'm hoping it will finally give me some relief. My doctor recommended it, but I’m not sure if it’ll work for me.",I’m not sure if it’ll work for me,neutral,medium,prospective,social,synthetic,"POST:
+I've been hearing from my friends that CBT can really help manage health anxiety, and I'm hoping it will finally give me some relief. My doctor recommended it, but I’m not sure if it’ll work for me.
+
+EXPECTATION:
+I’m not sure if it’ll work for me"
+624305da-0026-4496-a3ad-75bbe3a1f14e,cancer,controlled,"I've been dealing with breast cancer for a while now, and I’ve tried several treatments. My oncologist suggested starting hormone therapy with tamoxifen to help manage my symptoms. I really hope it will reduce the hot flashes and night sweats that have been so disruptive. Fingers crossed this works better than the last treatment did.",I really hope it will reduce the hot flashes and night sweats that have been so disruptive,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with breast cancer for a while now, and I’ve tried several treatments. My oncologist suggested starting hormone therapy with tamoxifen to help manage my symptoms. I really hope it will reduce the hot flashes and night sweats that have been so disruptive. Fingers crossed this works better than the last treatment did.
+
+EXPECTATION:
+I really hope it will reduce the hot flashes and night sweats that have been so disruptive"
+8c5fe851-1e6f-422e-af64-6b658490767f,healthanxiety,controlled,"I’ve been taking sertraline for my health anxiety, but I’m not sure if it’s going to help. My friend says CBT might work better, and I hope that’s true because I’ve tried so many things already. On the other hand, I feel like nothing has really changed since starting this medication, which makes me doubt its effectiveness.",I’m not sure if it’s going to help,neutral,low,prospective,social,synthetic,"POST:
+I’ve been taking sertraline for my health anxiety, but I’m not sure if it’s going to help. My friend says CBT might work better, and I hope that’s true because I’ve tried so many things already. On the other hand, I feel like nothing has really changed since starting this medication, which makes me doubt its effectiveness.
+
+EXPECTATION:
+I’m not sure if it’s going to help"
+8c5fe851-1e6f-422e-af64-6b658490767f,healthanxiety,controlled,"I’ve been taking sertraline for my health anxiety, but I’m not sure if it’s going to help. My friend says CBT might work better, and I hope that’s true because I’ve tried so many things already. On the other hand, I feel like nothing has really changed since starting this medication, which makes me doubt its effectiveness.","I feel like nothing has really changed since starting this medication, which makes me doubt its effectiveness",negative,medium,retrospective,personal,synthetic,"POST:
+I’ve been taking sertraline for my health anxiety, but I’m not sure if it’s going to help. My friend says CBT might work better, and I hope that’s true because I’ve tried so many things already. On the other hand, I feel like nothing has really changed since starting this medication, which makes me doubt its effectiveness.
+
+EXPECTATION:
+I feel like nothing has really changed since starting this medication, which makes me doubt its effectiveness"
+3257593a-6320-4eb0-8ad7-7965000f8eed,medical_advice,controlled,"My psychiatrist prescribed sertraline for my generalized anxiety disorder, and I’m really hoping it will reduce my panic attacks. My doctor said it can take a few weeks to kick in, so I’ll keep monitoring how I feel over the next month or two.",I’m really hoping it will reduce my panic attacks,positive,high,prospective,professional,synthetic,"POST:
+My psychiatrist prescribed sertraline for my generalized anxiety disorder, and I’m really hoping it will reduce my panic attacks. My doctor said it can take a few weeks to kick in, so I’ll keep monitoring how I feel over the next month or two.
+
+EXPECTATION:
+I’m really hoping it will reduce my panic attacks"
+ab07589c-c091-4565-b713-9d547f9484af,medical_advice,controlled,"I've been dealing with chronic back pain for years, and I really think that starting physical therapy will finally make a difference. I’ve read online that it can be very effective, but I just hope this time it actually works for me.","I’ve read online that it can be very effective, but I just hope this time it actually works for me",positive,medium,prospective,media,synthetic,"POST:
+I've been dealing with chronic back pain for years, and I really think that starting physical therapy will finally make a difference. I’ve read online that it can be very effective, but I just hope this time it actually works for me.
+
+EXPECTATION:
+I’ve read online that it can be very effective, but I just hope this time it actually works for me"
+4b2e18f3-6e29-45f0-aab7-95dc87d04998,mentalhealth,controlled,"I've been struggling with anxiety for years, and I’m hoping that starting the new medication prescribed by my therapist will finally make a difference. I just need it to work this time; I’ve tried so many things before with mixed results. Fingers crossed!",I’m hoping that starting the new medication prescribed by my therapist will finally make a difference,positive,medium,prospective,personal,synthetic,"POST:
+I've been struggling with anxiety for years, and I’m hoping that starting the new medication prescribed by my therapist will finally make a difference. I just need it to work this time; I’ve tried so many things before with mixed results. Fingers crossed!
+
+EXPECTATION:
+I’m hoping that starting the new medication prescribed by my therapist will finally make a difference"
+92df9577-3788-4868-af08-ae176526c71c,chronicillness,controlled,"I’ve been dealing with chronic migraines for years, and my neurologist prescribed verapamil to try and reduce their frequency. I really hope it works because I’m tired of missing out on life. But honestly, I'm not sure if anything will help this time around. My previous medications didn’t do much for me, so I’m a bit skeptical.",I really hope it works because I’m tired of missing out on life,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic migraines for years, and my neurologist prescribed verapamil to try and reduce their frequency. I really hope it works because I’m tired of missing out on life. But honestly, I'm not sure if anything will help this time around. My previous medications didn’t do much for me, so I’m a bit skeptical.
+
+EXPECTATION:
+I really hope it works because I’m tired of missing out on life"
+92df9577-3788-4868-af08-ae176526c71c,chronicillness,controlled,"I’ve been dealing with chronic migraines for years, and my neurologist prescribed verapamil to try and reduce their frequency. I really hope it works because I’m tired of missing out on life. But honestly, I'm not sure if anything will help this time around. My previous medications didn’t do much for me, so I’m a bit skeptical.",I'm not sure if anything will help this time around,neutral,low,retrospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic migraines for years, and my neurologist prescribed verapamil to try and reduce their frequency. I really hope it works because I’m tired of missing out on life. But honestly, I'm not sure if anything will help this time around. My previous medications didn’t do much for me, so I’m a bit skeptical.
+
+EXPECTATION:
+I'm not sure if anything will help this time around"
+60491f6b-32bc-4de9-84ab-553fead409da,ptsd,controlled,"I started taking sertraline a week ago, hoping it will help manage my PTSD flashbacks. But I'm not sure if it's going to work for me. My friend said that CBT helped her a lot, but I’m worried it might just be another disappointment like the last few treatments I tried.","I started taking sertraline a week ago, hoping it will help manage my PTSD flashbacks",positive,medium,prospective,not_specified,synthetic,"POST:
+I started taking sertraline a week ago, hoping it will help manage my PTSD flashbacks. But I'm not sure if it's going to work for me. My friend said that CBT helped her a lot, but I’m worried it might just be another disappointment like the last few treatments I tried.
+
+EXPECTATION:
+I started taking sertraline a week ago, hoping it will help manage my PTSD flashbacks"
+60491f6b-32bc-4de9-84ab-553fead409da,ptsd,controlled,"I started taking sertraline a week ago, hoping it will help manage my PTSD flashbacks. But I'm not sure if it's going to work for me. My friend said that CBT helped her a lot, but I’m worried it might just be another disappointment like the last few treatments I tried.",I’m worried it might just be another disappointment like the last few treatments I tried,negative,low,retrospective,not_specified,synthetic,"POST:
+I started taking sertraline a week ago, hoping it will help manage my PTSD flashbacks. But I'm not sure if it's going to work for me. My friend said that CBT helped her a lot, but I’m worried it might just be another disappointment like the last few treatments I tried.
+
+EXPECTATION:
+I’m worried it might just be another disappointment like the last few treatments I tried"
+62bfc7ed-2243-4b93-b536-ac6a2ba94952,anxiety,controlled,"I’ve been dealing with social anxiety for years, and I’m really worried about the side effects of taking clonazepam. My friend said it could make me feel drowsy all day long, which is a big concern since I need to work full-time. Hopefully, this won’t happen to me.","Hopefully, this won’t happen to me",negative,low,prospective,social,synthetic,"POST:
+I’ve been dealing with social anxiety for years, and I’m really worried about the side effects of taking clonazepam. My friend said it could make me feel drowsy all day long, which is a big concern since I need to work full-time. Hopefully, this won’t happen to me.
+
+EXPECTATION:
+Hopefully, this won’t happen to me"
+33a90529-9290-4b12-90ab-d938e852bc44,mentalhealth,controlled,"Hey everyone, I've been dealing with social anxiety for a while now and my therapist suggested trying cognitive behavioral therapy (CBT). I’m not sure if it will really help me, but I hope it does. I’ve heard from friends that CBT can be life-changing, so I’m giving it a shot. Fingers crossed!","I’m not sure if it will really help me, but I hope it does",positive,medium,prospective,social,synthetic,"POST:
+Hey everyone, I've been dealing with social anxiety for a while now and my therapist suggested trying cognitive behavioral therapy (CBT). I’m not sure if it will really help me, but I hope it does. I’ve heard from friends that CBT can be life-changing, so I’m giving it a shot. Fingers crossed!
+
+EXPECTATION:
+I’m not sure if it will really help me, but I hope it does"
+7d59d267-522f-4537-8df5-24405e444fe0,diabetes,controlled,"I’ve been taking metformin for my type 2 diabetes, but I’m not sure it will really help me manage my blood sugar levels. My friend said that insulin might be a better option, and I hope she’s right. But if this doesn’t work out, I fear I’ll have to go on insulin sooner than expected.",I’m not sure it will really help me manage my blood sugar levels,neutral,low,prospective,social,synthetic,"POST:
+I’ve been taking metformin for my type 2 diabetes, but I’m not sure it will really help me manage my blood sugar levels. My friend said that insulin might be a better option, and I hope she’s right. But if this doesn’t work out, I fear I’ll have to go on insulin sooner than expected.
+
+EXPECTATION:
+I’m not sure it will really help me manage my blood sugar levels"
+7d59d267-522f-4537-8df5-24405e444fe0,diabetes,controlled,"I’ve been taking metformin for my type 2 diabetes, but I’m not sure it will really help me manage my blood sugar levels. My friend said that insulin might be a better option, and I hope she’s right. But if this doesn’t work out, I fear I’ll have to go on insulin sooner than expected.",I fear I’ll have to go on insulin sooner than expected,negative,medium,retrospective,self_efficacy,synthetic,"POST:
+I’ve been taking metformin for my type 2 diabetes, but I’m not sure it will really help me manage my blood sugar levels. My friend said that insulin might be a better option, and I hope she’s right. But if this doesn’t work out, I fear I’ll have to go on insulin sooner than expected.
+
+EXPECTATION:
+I fear I’ll have to go on insulin sooner than expected"
+210e64ae-dbe5-49f9-8f0c-9534c8c05afc,healthanxiety,controlled,"I've been dealing with health anxiety for years, and I'm finally starting a new medication called sertraline. My doctor said it should help reduce my constant worry, but I’m not sure if it will work this time around. I really hope it does because I’ve tried so many things without lasting results.",I’m not sure if it will work this time around,neutral,low,prospective,personal,synthetic,"POST:
+I've been dealing with health anxiety for years, and I'm finally starting a new medication called sertraline. My doctor said it should help reduce my constant worry, but I’m not sure if it will work this time around. I really hope it does because I’ve tried so many things without lasting results.
+
+EXPECTATION:
+I’m not sure if it will work this time around"
+210e64ae-dbe5-49f9-8f0c-9534c8c05afc,healthanxiety,controlled,"I've been dealing with health anxiety for years, and I'm finally starting a new medication called sertraline. My doctor said it should help reduce my constant worry, but I’m not sure if it will work this time around. I really hope it does because I’ve tried so many things without lasting results.",I really hope it does because I’ve tried so many things without lasting results,positive,high,prospective,not_specified,synthetic,"POST:
+I've been dealing with health anxiety for years, and I'm finally starting a new medication called sertraline. My doctor said it should help reduce my constant worry, but I’m not sure if it will work this time around. I really hope it does because I’ve tried so many things without lasting results.
+
+EXPECTATION:
+I really hope it does because I’ve tried so many things without lasting results"
+35b1afe4-50dc-4a3b-a682-8e1e698e4c81,bipolarreddit,controlled,"I've been trying to manage my bipolar mood swings with a combination of medication and therapy. I really believe that sticking to the treatment plan will help stabilize my moods over time, especially during stressful periods at work. I'm hoping this approach will make a real difference in how I feel day-to-day.",I'm hoping this approach will make a real difference in how I feel day-to-day,positive,high,prospective,self_efficacy,synthetic,"POST:
+I've been trying to manage my bipolar mood swings with a combination of medication and therapy. I really believe that sticking to the treatment plan will help stabilize my moods over time, especially during stressful periods at work. I'm hoping this approach will make a real difference in how I feel day-to-day.
+
+EXPECTATION:
+I'm hoping this approach will make a real difference in how I feel day-to-day"
+49c5cbfc-05ac-4b11-a034-2bdd6c144752,askdocs,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, and I’m not sure if it will really help. My friend suggested it might work, but I just hope it does something for me this time around.",I’m not sure if it will really help,neutral,low,prospective,social,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, and I’m not sure if it will really help. My friend suggested it might work, but I just hope it does something for me this time around.
+
+EXPECTATION:
+I’m not sure if it will really help"
+4d88f0dd-de17-40ae-97a5-90e00b98c39b,bipolarreddit,controlled,"I’ve been dealing with bipolar disorder for years, and I’m trying a new therapy called DBT. My therapist mentioned it might help me manage my emotions better, but I’m not sure if it will work this time around. Last year’s treatment didn’t seem to stick, so I’m hoping DBT can provide some long-term stability. Fingers crossed!",I’m not sure if it will work this time around,neutral,low,prospective,personal,synthetic,"POST:
+I’ve been dealing with bipolar disorder for years, and I’m trying a new therapy called DBT. My therapist mentioned it might help me manage my emotions better, but I’m not sure if it will work this time around. Last year’s treatment didn’t seem to stick, so I’m hoping DBT can provide some long-term stability. Fingers crossed!
+
+EXPECTATION:
+I’m not sure if it will work this time around"
+4d88f0dd-de17-40ae-97a5-90e00b98c39b,bipolarreddit,controlled,"I’ve been dealing with bipolar disorder for years, and I’m trying a new therapy called DBT. My therapist mentioned it might help me manage my emotions better, but I’m not sure if it will work this time around. Last year’s treatment didn’t seem to stick, so I’m hoping DBT can provide some long-term stability. Fingers crossed!",I’m hoping DBT can provide some long-term stability,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with bipolar disorder for years, and I’m trying a new therapy called DBT. My therapist mentioned it might help me manage my emotions better, but I’m not sure if it will work this time around. Last year’s treatment didn’t seem to stick, so I’m hoping DBT can provide some long-term stability. Fingers crossed!
+
+EXPECTATION:
+I’m hoping DBT can provide some long-term stability"
+d7c3ac68-1113-4396-913e-b279dcba3c12,chronicillness,controlled,"I’ve been dealing with chronic fatigue for years, and I’m starting a new medication regimen. My doctor prescribed modafinil, but honestly, I'm not sure it will make much of a difference. On the one hand, I hope this helps me regain some energy levels. But on the other hand, I fear that it might just be another disappointment in my long struggle with this condition.",I hope this helps me regain some energy levels,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic fatigue for years, and I’m starting a new medication regimen. My doctor prescribed modafinil, but honestly, I'm not sure it will make much of a difference. On the one hand, I hope this helps me regain some energy levels. But on the other hand, I fear that it might just be another disappointment in my long struggle with this condition.
+
+EXPECTATION:
+I hope this helps me regain some energy levels"
+d7c3ac68-1113-4396-913e-b279dcba3c12,chronicillness,controlled,"I’ve been dealing with chronic fatigue for years, and I’m starting a new medication regimen. My doctor prescribed modafinil, but honestly, I'm not sure it will make much of a difference. On the one hand, I hope this helps me regain some energy levels. But on the other hand, I fear that it might just be another disappointment in my long struggle with this condition.",I fear that it might just be another disappointment in my long struggle with this condition,negative,low,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic fatigue for years, and I’m starting a new medication regimen. My doctor prescribed modafinil, but honestly, I'm not sure it will make much of a difference. On the one hand, I hope this helps me regain some energy levels. But on the other hand, I fear that it might just be another disappointment in my long struggle with this condition.
+
+EXPECTATION:
+I fear that it might just be another disappointment in my long struggle with this condition"
+bb816787-f206-462f-8066-8c840667e9ce,ptsd,controlled,"I've been struggling with flashbacks and nightmares since my diagnosis, but I’m hopeful that the EMDR therapy will finally help me. My friend recommended it after she saw great results for her PTSD, so I decided to give it a try. Fingers crossed!",I’m hopeful that the EMDR therapy will finally help me,positive,medium,prospective,social,synthetic,"POST:
+I've been struggling with flashbacks and nightmares since my diagnosis, but I’m hopeful that the EMDR therapy will finally help me. My friend recommended it after she saw great results for her PTSD, so I decided to give it a try. Fingers crossed!
+
+EXPECTATION:
+I’m hopeful that the EMDR therapy will finally help me"
+12573247-388d-4f84-9fc0-d075960ba9ae,anxiety,controlled,"I’ve been dealing with generalized anxiety for years, and my therapist suggested I try exposure therapy. The idea of facing my fears feels daunting, but I hope it will finally give me the tools to manage my anxiety better. My doctor said it could really help, so I’m taking that as a sign to give it a chance.",I hope it will finally give me the tools to manage my anxiety better,positive,medium,prospective,professional,synthetic,"POST:
+I’ve been dealing with generalized anxiety for years, and my therapist suggested I try exposure therapy. The idea of facing my fears feels daunting, but I hope it will finally give me the tools to manage my anxiety better. My doctor said it could really help, so I’m taking that as a sign to give it a chance.
+
+EXPECTATION:
+I hope it will finally give me the tools to manage my anxiety better"
+7a4289c7-d9e4-40cd-b9a6-f74b1e231da5,pcos,controlled,"I started taking metformin a few months ago, thinking it would help my PCOS symptoms. But honestly, I don't think it's making much of a difference at all. My periods are still irregular and I'm still struggling with weight gain. Maybe I just need to give it more time or try something else.",I don't think it's making much of a difference at all,negative,medium,retrospective,personal,synthetic,"POST:
+I started taking metformin a few months ago, thinking it would help my PCOS symptoms. But honestly, I don't think it's making much of a difference at all. My periods are still irregular and I'm still struggling with weight gain. Maybe I just need to give it more time or try something else.
+
+EXPECTATION:
+I don't think it's making much of a difference at all"
+2baca46c-5e4c-48bf-a8c5-65f01c49c1dc,diabetes,controlled,"After reading some online forums, I’m not sure if metformin will help my type 2 diabetes. My doctor prescribed it for better blood sugar control, but the articles I read suggested mixed results and potential side effects like nausea and fatigue.",I’m not sure if metformin will help my type 2 diabetes,neutral,low,prospective,media,synthetic,"POST:
+After reading some online forums, I’m not sure if metformin will help my type 2 diabetes. My doctor prescribed it for better blood sugar control, but the articles I read suggested mixed results and potential side effects like nausea and fatigue.
+
+EXPECTATION:
+I’m not sure if metformin will help my type 2 diabetes"
+e1e361ec-4b03-4da6-8ec3-7effd6f3809a,mentalhealth,controlled,"I’ve been struggling with anxiety for years, and my therapist suggested I try CBT. My doctor thinks it will really help me manage my symptoms better, so I’m hoping this is the breakthrough I need.","My doctor thinks it will really help me manage my symptoms better, so I’m hoping this is the breakthrough I need",positive,high,prospective,professional,synthetic,"POST:
+I’ve been struggling with anxiety for years, and my therapist suggested I try CBT. My doctor thinks it will really help me manage my symptoms better, so I’m hoping this is the breakthrough I need.
+
+EXPECTATION:
+My doctor thinks it will really help me manage my symptoms better, so I’m hoping this is the breakthrough I need"
+c53c9def-5408-444e-9040-8cb639803dbb,bipolarreddit,controlled,"I've been taking lamotrigine for a few weeks, and I'm really hoping it will stabilize my moods. My friend said it helped her a lot, so I’m crossing my fingers!",I'm really hoping it will stabilize my moods,positive,medium,prospective,social,synthetic,"POST:
+I've been taking lamotrigine for a few weeks, and I'm really hoping it will stabilize my moods. My friend said it helped her a lot, so I’m crossing my fingers!
+
+EXPECTATION:
+I'm really hoping it will stabilize my moods"
+8c251a67-e60e-44ff-ab9b-0f02bfc10be3,ptsd,controlled,"My therapist recommended exposure therapy for my PTSD, and I'm really hoping it will give me the coping skills to face my fears. I've been avoiding so many situations because of flashbacks, but I know this can help me move forward.",I'm really hoping it will give me the coping skills to face my fears,positive,high,prospective,professional,synthetic,"POST:
+My therapist recommended exposure therapy for my PTSD, and I'm really hoping it will give me the coping skills to face my fears. I've been avoiding so many situations because of flashbacks, but I know this can help me move forward.
+
+EXPECTATION:
+I'm really hoping it will give me the coping skills to face my fears"
+32feb5f5-461d-4337-ab9f-c4b657cfb758,medical_advice,controlled,"I’ve been trying to manage my anxiety through a combination of therapy and lifestyle changes. I really believe that if I stick to the routine, it will help me feel more in control. I’m not sure how much it will improve, but I hope it makes a difference in my daily life.","I really believe that if I stick to the routine, it will help me feel more in control",positive,high,prospective,self_efficacy,synthetic,"POST:
+I’ve been trying to manage my anxiety through a combination of therapy and lifestyle changes. I really believe that if I stick to the routine, it will help me feel more in control. I’m not sure how much it will improve, but I hope it makes a difference in my daily life.
+
+EXPECTATION:
+I really believe that if I stick to the routine, it will help me feel more in control"
+fc044ae3-8d57-4385-9de1-f025804c9108,askdocs,controlled,"After reading several online forums, I’m not sure if starting insulin will help manage my type 2 diabetes. My doctor prescribed it to reduce my blood sugar levels and prevent further complications, but the posts mention side effects like weight gain and low blood sugar episodes that scare me.",I’m not sure if starting insulin will help manage my type 2 diabetes,neutral,low,prospective,media,synthetic,"POST:
+After reading several online forums, I’m not sure if starting insulin will help manage my type 2 diabetes. My doctor prescribed it to reduce my blood sugar levels and prevent further complications, but the posts mention side effects like weight gain and low blood sugar episodes that scare me.
+
+EXPECTATION:
+I’m not sure if starting insulin will help manage my type 2 diabetes"
+544079bd-f095-423b-9190-baa6563ba4d9,ptsd,controlled,"I've been struggling with PTSD for years, and I'm finally starting CBT. I really hope it helps me get back to a more normal life, you know? It feels like such a long road but I just want to feel better and not be consumed by these thoughts all the time.",I really hope it helps me get back to a more normal life,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with PTSD for years, and I'm finally starting CBT. I really hope it helps me get back to a more normal life, you know? It feels like such a long road but I just want to feel better and not be consumed by these thoughts all the time.
+
+EXPECTATION:
+I really hope it helps me get back to a more normal life"
+091c0ac1-a3f4-4547-b95f-efe2a2d6bdbd,medical_advice,controlled,"I’ve been dealing with chronic pain for years, and I’m hoping that starting a new medication will finally give me some relief. My doctor prescribed pregabalin to help manage my symptoms, and I really believe it could make a difference in my daily life. Fingers crossed!",I really believe it could make a difference in my daily life,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic pain for years, and I’m hoping that starting a new medication will finally give me some relief. My doctor prescribed pregabalin to help manage my symptoms, and I really believe it could make a difference in my daily life. Fingers crossed!
+
+EXPECTATION:
+I really believe it could make a difference in my daily life"
+4b32cc8e-1b01-4c75-9c84-1f53e8c53304,cancer,controlled,"I’ve been reading a lot of online forums about chemotherapy, and I’m not sure if it will help my cancer. Some people say the side effects are too severe compared to the benefits, but others claim it’s their only hope for recovery. I just want this treatment to work, even though the uncertainty is killing me.",I’m not sure if it will help my cancer,neutral,low,prospective,media,synthetic,"POST:
+I’ve been reading a lot of online forums about chemotherapy, and I’m not sure if it will help my cancer. Some people say the side effects are too severe compared to the benefits, but others claim it’s their only hope for recovery. I just want this treatment to work, even though the uncertainty is killing me.
+
+EXPECTATION:
+I’m not sure if it will help my cancer"
+a706b522-84d0-4970-9052-5b462de6f4fa,anxiety,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, and I really hope it starts to kick in soon. My doctor said it might take a few weeks to see improvements, but I’m still worried about how long it will actually work. Hopefully this helps me feel more at ease in social situations by the next therapy session.",I really hope it starts to kick in soon,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, and I really hope it starts to kick in soon. My doctor said it might take a few weeks to see improvements, but I’m still worried about how long it will actually work. Hopefully this helps me feel more at ease in social situations by the next therapy session.
+
+EXPECTATION:
+I really hope it starts to kick in soon"
+a706b522-84d0-4970-9052-5b462de6f4fa,anxiety,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, and I really hope it starts to kick in soon. My doctor said it might take a few weeks to see improvements, but I’m still worried about how long it will actually work. Hopefully this helps me feel more at ease in social situations by the next therapy session.",I’m still worried about how long it will actually work,neutral,low,prospective,personal,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, and I really hope it starts to kick in soon. My doctor said it might take a few weeks to see improvements, but I’m still worried about how long it will actually work. Hopefully this helps me feel more at ease in social situations by the next therapy session.
+
+EXPECTATION:
+I’m still worried about how long it will actually work"
+3f92bc60-11a1-456f-a73f-ba5d0c76888f,medical_advice,controlled,"I started taking metformin for my type 2 diabetes, and I really hope it will help control my blood sugar levels. My A1C was a bit high last check-up, so I’m worried about how this will work out. Fingers crossed!",I really hope it will help control my blood sugar levels,positive,medium,prospective,not_specified,synthetic,"POST:
+I started taking metformin for my type 2 diabetes, and I really hope it will help control my blood sugar levels. My A1C was a bit high last check-up, so I’m worried about how this will work out. Fingers crossed!
+
+EXPECTATION:
+I really hope it will help control my blood sugar levels"
+5511bacb-58f6-4c59-9d34-6ec6ecb6d8f2,anxiety,controlled,"I started taking sertraline a month ago, but I’m not sure it’s really helping. My anxiety is still there, and sometimes feels worse than before. I wonder if I should have tried something else.",I’m not sure it’s really helping,negative,low,retrospective,personal,synthetic,"POST:
+I started taking sertraline a month ago, but I’m not sure it’s really helping. My anxiety is still there, and sometimes feels worse than before. I wonder if I should have tried something else.
+
+EXPECTATION:
+I’m not sure it’s really helping"
+1ed66ad0-d4fd-40b1-9c15-0b383d2e256a,depression,controlled,"I’ve been feeling really down lately, and my friend recommended I try therapy. I’m not sure if it will help much, but I hope it can give me some relief from the constant sadness and fatigue.","I’m not sure if it will help much, but I hope it can give me some relief from the constant sadness and fatigue",neutral,medium,prospective,social,synthetic,"POST:
+I’ve been feeling really down lately, and my friend recommended I try therapy. I’m not sure if it will help much, but I hope it can give me some relief from the constant sadness and fatigue.
+
+EXPECTATION:
+I’m not sure if it will help much, but I hope it can give me some relief from the constant sadness and fatigue"
+7f507556-6446-403a-99f2-ec0f1febc00f,depression,controlled,"I’ve been reading a lot of forums saying that escitalopram can really help with depression, but I’m not sure if it will work for me. My doctor prescribed it and said it might take a few weeks to kick in, so here’s hoping!",I’m not sure if it will work for me,neutral,low,prospective,media,synthetic,"POST:
+I’ve been reading a lot of forums saying that escitalopram can really help with depression, but I’m not sure if it will work for me. My doctor prescribed it and said it might take a few weeks to kick in, so here’s hoping!
+
+EXPECTATION:
+I’m not sure if it will work for me"
+6633b006-b76b-4963-a072-16a9d11fab99,chronicillness,controlled,"I’ve been taking metformin for my type 2 diabetes, but I’m not sure it’s really helping. My blood sugar levels haven’t improved much since starting the medication, and I feel like I’m just going through the motions of counting carbs and monitoring my glucose all day long without seeing any real change in how I feel.",I’m not sure it’s really helping,negative,low,retrospective,personal,synthetic,"POST:
+I’ve been taking metformin for my type 2 diabetes, but I’m not sure it’s really helping. My blood sugar levels haven’t improved much since starting the medication, and I feel like I’m just going through the motions of counting carbs and monitoring my glucose all day long without seeing any real change in how I feel.
+
+EXPECTATION:
+I’m not sure it’s really helping"
+876dd573-1572-4511-b1fd-d43b50011539,chronicillness,controlled,"I've been struggling with chronic fatigue for years, and my doctor suggested I try modafinil. My friend said it could really help me stay more alert during the day, so I’m hoping it works wonders for me too. But I can’t help but wonder if it will just be another disappointment like some of the other medications I’ve tried in the past.",I’m hoping it works wonders for me too,positive,medium,prospective,social,synthetic,"POST:
+I've been struggling with chronic fatigue for years, and my doctor suggested I try modafinil. My friend said it could really help me stay more alert during the day, so I’m hoping it works wonders for me too. But I can’t help but wonder if it will just be another disappointment like some of the other medications I’ve tried in the past.
+
+EXPECTATION:
+I’m hoping it works wonders for me too"
+876dd573-1572-4511-b1fd-d43b50011539,chronicillness,controlled,"I've been struggling with chronic fatigue for years, and my doctor suggested I try modafinil. My friend said it could really help me stay more alert during the day, so I’m hoping it works wonders for me too. But I can’t help but wonder if it will just be another disappointment like some of the other medications I’ve tried in the past.",But I can’t help but wonder if it will just be another disappointment like some of the other medications I’ve tried in the past,negative,low,prospective,not_specified,synthetic,"POST:
+I've been struggling with chronic fatigue for years, and my doctor suggested I try modafinil. My friend said it could really help me stay more alert during the day, so I’m hoping it works wonders for me too. But I can’t help but wonder if it will just be another disappointment like some of the other medications I’ve tried in the past.
+
+EXPECTATION:
+But I can’t help but wonder if it will just be another disappointment like some of the other medications I’ve tried in the past"
+c50c5f19-8e78-4355-9bfb-ba3111fbde77,ptsd,controlled,"I’ve been struggling with PTSD for years, and I’m really worried about the side effects of taking sertraline. My therapist suggested it might help, but I’m not sure if it will be worth the nausea and drowsiness. Hopefully, this doesn’t make things worse for me.",I’m not sure if it will be worth the nausea and drowsiness,negative,medium,prospective,personal,synthetic,"POST:
+I’ve been struggling with PTSD for years, and I’m really worried about the side effects of taking sertraline. My therapist suggested it might help, but I’m not sure if it will be worth the nausea and drowsiness. Hopefully, this doesn’t make things worse for me.
+
+EXPECTATION:
+I’m not sure if it will be worth the nausea and drowsiness"
+2c7a40b2-d7aa-4ef4-b18e-6e20b5ed5bdf,mentalhealth,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure if it will really help. My friend said CBT might work better for me, and I hope that’s true. On the other hand, I’m worried that nothing will change at all.",I’m not sure if it will really help,neutral,low,prospective,social,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure if it will really help. My friend said CBT might work better for me, and I hope that’s true. On the other hand, I’m worried that nothing will change at all.
+
+EXPECTATION:
+I’m not sure if it will really help"
+2c7a40b2-d7aa-4ef4-b18e-6e20b5ed5bdf,mentalhealth,controlled,"I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure if it will really help. My friend said CBT might work better for me, and I hope that’s true. On the other hand, I’m worried that nothing will change at all.",I’m worried that nothing will change at all,negative,medium,retrospective,personal,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, but I’m not sure if it will really help. My friend said CBT might work better for me, and I hope that’s true. On the other hand, I’m worried that nothing will change at all.
+
+EXPECTATION:
+I’m worried that nothing will change at all"
+7840bb28-fbd5-4d60-b7fc-3523532a5ea8,cancer,controlled,"I started taking tamoxifen for breast cancer prevention, but I’m not sure if it will really make a difference. My doctor said it could reduce the risk by about 50%, but that seems too good to be true. On the other hand, I’ve heard from friends who are also on this medication and they say it’s worth a try, so maybe it will help me feel more secure about my health.",I’m not sure if it will really make a difference,neutral,low,prospective,social,synthetic,"POST:
+I started taking tamoxifen for breast cancer prevention, but I’m not sure if it will really make a difference. My doctor said it could reduce the risk by about 50%, but that seems too good to be true. On the other hand, I’ve heard from friends who are also on this medication and they say it’s worth a try, so maybe it will help me feel more secure about my health.
+
+EXPECTATION:
+I’m not sure if it will really make a difference"
+7840bb28-fbd5-4d60-b7fc-3523532a5ea8,cancer,controlled,"I started taking tamoxifen for breast cancer prevention, but I’m not sure if it will really make a difference. My doctor said it could reduce the risk by about 50%, but that seems too good to be true. On the other hand, I’ve heard from friends who are also on this medication and they say it’s worth a try, so maybe it will help me feel more secure about my health.",maybe it will help me feel more secure about my health,positive,medium,prospective,personal,synthetic,"POST:
+I started taking tamoxifen for breast cancer prevention, but I’m not sure if it will really make a difference. My doctor said it could reduce the risk by about 50%, but that seems too good to be true. On the other hand, I’ve heard from friends who are also on this medication and they say it’s worth a try, so maybe it will help me feel more secure about my health.
+
+EXPECTATION:
+maybe it will help me feel more secure about my health"
+5db579ee-a8d8-4a14-babe-7492b9d1e918,ptsd,controlled,"I've been struggling with PTSD for years, and I think my new approach to dealing with triggers will finally make a difference. I’ve started using mindfulness techniques every day, and I’m really hoping it helps me manage better in social situations without feeling overwhelmed.",I’m really hoping it helps me manage better in social situations without feeling overwhelmed,positive,high,prospective,self_efficacy,synthetic,"POST:
+I've been struggling with PTSD for years, and I think my new approach to dealing with triggers will finally make a difference. I’ve started using mindfulness techniques every day, and I’m really hoping it helps me manage better in social situations without feeling overwhelmed.
+
+EXPECTATION:
+I’m really hoping it helps me manage better in social situations without feeling overwhelmed"
+c89794be-6374-47ac-b5be-4a9590a8ae54,cancer,controlled,"After reading a lot of online forums, I’m still not sure if this chemotherapy will help my cancer. The articles suggested it could shrink tumors, but I’ve also heard stories where it didn’t make a difference at all.",I’m still not sure if this chemotherapy will help my cancer,neutral,low,prospective,media,synthetic,"POST:
+After reading a lot of online forums, I’m still not sure if this chemotherapy will help my cancer. The articles suggested it could shrink tumors, but I’ve also heard stories where it didn’t make a difference at all.
+
+EXPECTATION:
+I’m still not sure if this chemotherapy will help my cancer"
+8be28772-e429-42af-a223-9e9f4c2e3f16,askdocs,controlled,"After reading several articles online, I’m really hoping that insulin will help control my type 2 diabetes. I’ve been struggling to manage my blood sugar levels despite diet and exercise changes, so I’m taking this as a last resort. Fingers crossed!",I’m really hoping that insulin will help control my type 2 diabetes,positive,medium,prospective,media,synthetic,"POST:
+After reading several articles online, I’m really hoping that insulin will help control my type 2 diabetes. I’ve been struggling to manage my blood sugar levels despite diet and exercise changes, so I’m taking this as a last resort. Fingers crossed!
+
+EXPECTATION:
+I’m really hoping that insulin will help control my type 2 diabetes"
+5d9b333c-596b-4516-97d6-e1c6d7d402e4,anxiety,fewshot,"I've been struggling with generalized anxiety disorder for years, and my therapist recommended I try cognitive behavioral therapy (CBT). I hope it will finally help me manage my panic attacks better. I’ve tried other methods before but nothing seemed to work as well as expected. Fingers crossed this time around!",I hope it will finally help me manage my panic attacks better,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with generalized anxiety disorder for years, and my therapist recommended I try cognitive behavioral therapy (CBT). I hope it will finally help me manage my panic attacks better. I’ve tried other methods before but nothing seemed to work as well as expected. Fingers crossed this time around!
+
+EXPECTATION:
+I hope it will finally help me manage my panic attacks better"
+edd3aecf-9c28-4b80-b2be-f727d5b4e75c,bipolarreddit,fewshot,"I’ve been struggling with bipolar disorder for years, and I’m trying different treatments to find what works. My therapist suggested I start EMDR therapy, which is supposed to help manage my mood swings. However, I’m not sure if it will make a difference since nothing has really worked so far.",I’m not sure if it will make a difference,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with bipolar disorder for years, and I’m trying different treatments to find what works. My therapist suggested I start EMDR therapy, which is supposed to help manage my mood swings. However, I’m not sure if it will make a difference since nothing has really worked so far.
+
+EXPECTATION:
+I’m not sure if it will make a difference"
+ceacab0a-5b4b-47d0-89e4-f315d339aa1b,depression,fewshot,"I’ve been dealing with depression for a while now, and my therapist suggested I start on escitalopram. Honestly, I’m not sure it will make much of a difference. I’ve tried other medications before that didn’t work out, so I’m just hoping this one is different.",I’m not sure it will make much of a difference,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with depression for a while now, and my therapist suggested I start on escitalopram. Honestly, I’m not sure it will make much of a difference. I’ve tried other medications before that didn’t work out, so I’m just hoping this one is different.
+
+EXPECTATION:
+I’m not sure it will make much of a difference"
+785af83e-4743-4c60-a080-f65d71f896dd,askdocs,fewshot,"I’ve been struggling with PCOS for a while now, and my doctor prescribed metformin to help regulate my menstrual cycle. I’m hoping it will make a difference in reducing the acne and improving my overall energy levels. I really need this to work because I feel like it’s affecting my self-esteem and daily life.",I’m hoping it will make a difference in reducing the acne and improving my overall energy levels,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with PCOS for a while now, and my doctor prescribed metformin to help regulate my menstrual cycle. I’m hoping it will make a difference in reducing the acne and improving my overall energy levels. I really need this to work because I feel like it’s affecting my self-esteem and daily life.
+
+EXPECTATION:
+I’m hoping it will make a difference in reducing the acne and improving my overall energy levels"
+f6b0235f-088e-44d1-8f33-206ba5623712,pcos,fewshot,"I've been dealing with PCOS for a couple of years now, and it's really impacted my self-esteem. My dermatologist prescribed spironolactone to help with acne, but I’m not sure if it will work as well as the other medications I’ve tried. Hopefully this time it’s different, you know?",I’m not sure if it will work as well as the other medications I’ve tried,negative,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with PCOS for a couple of years now, and it's really impacted my self-esteem. My dermatologist prescribed spironolactone to help with acne, but I’m not sure if it will work as well as the other medications I’ve tried. Hopefully this time it’s different, you know?
+
+EXPECTATION:
+I’m not sure if it will work as well as the other medications I’ve tried"
+19eaff9e-4eb3-42d6-bdb6-0ce505abdbf8,healthanxiety,fewshot,"I've been struggling with generalized anxiety disorder for years, and every time I start a new medication, I'm always hopeful it will finally work. This time, my doctor prescribed sertraline, and I’m really hoping this one sticks because I’ve tried so many other things that didn’t help much.",I’m really hoping this one sticks because I’ve tried so many other things that didn’t help much,positive,high,prospective,not_specified,synthetic,"POST:
+I've been struggling with generalized anxiety disorder for years, and every time I start a new medication, I'm always hopeful it will finally work. This time, my doctor prescribed sertraline, and I’m really hoping this one sticks because I’ve tried so many other things that didn’t help much.
+
+EXPECTATION:
+I’m really hoping this one sticks because I’ve tried so many other things that didn’t help much"
+97952720-b625-4c01-845f-c97818978b33,ptsd,fewshot,"I've been struggling with PTSD for years, and I'm trying different therapies to find what works. My therapist suggested I start with EMDR therapy, which is supposed to help reprocess traumatic memories. I’m not sure if it will work for me, but I hope it does since I’ve tried so many other things that didn’t really help.","I’m not sure if it will work for me, but I hope it does",positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with PTSD for years, and I'm trying different therapies to find what works. My therapist suggested I start with EMDR therapy, which is supposed to help reprocess traumatic memories. I’m not sure if it will work for me, but I hope it does since I’ve tried so many other things that didn’t really help.
+
+EXPECTATION:
+I’m not sure if it will work for me, but I hope it does"
+521daafe-1481-4359-8364-14bb855315ec,anxiety,fewshot,"I’ve been dealing with generalized anxiety disorder for a while, and I’m really hoping that starting CBT will finally help me manage my symptoms. My therapist thinks it’s the right approach, but I’ve tried other things before without much success. Hopefully this time it’ll be different.",I’m really hoping that starting CBT will finally help me manage my symptoms,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with generalized anxiety disorder for a while, and I’m really hoping that starting CBT will finally help me manage my symptoms. My therapist thinks it’s the right approach, but I’ve tried other things before without much success. Hopefully this time it’ll be different.
+
+EXPECTATION:
+I’m really hoping that starting CBT will finally help me manage my symptoms"
+2ea5e070-f89c-4867-a724-a6fa95c2c38d,healthanxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try exposure therapy. I’m not sure if it will work because I’ve tried a few things that didn’t really help much. But I hope this time it might be different since the therapist seems very confident about its effectiveness.",I’m not sure if it will work,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try exposure therapy. I’m not sure if it will work because I’ve tried a few things that didn’t really help much. But I hope this time it might be different since the therapist seems very confident about its effectiveness.
+
+EXPECTATION:
+I’m not sure if it will work"
+75161d6c-d2e3-47f6-9048-30b24bf002ab,depression,fewshot,"I’ve been struggling with depression for a while now, and my doctor prescribed fluoxetine to help manage the symptoms. I’m hoping it will start making a difference soon since I’ve tried other methods that didn’t work out as well.",I’m hoping it will start making a difference soon,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with depression for a while now, and my doctor prescribed fluoxetine to help manage the symptoms. I’m hoping it will start making a difference soon since I’ve tried other methods that didn’t work out as well.
+
+EXPECTATION:
+I’m hoping it will start making a difference soon"
+48dcde61-470b-4b70-9b92-bb8c55976cef,healthanxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and I’m trying different therapies to find what works. My therapist suggested starting with CBT as it’s effective for managing anxiety symptoms. I really hope this helps me gain more control over my thoughts and reduce the constant worry.",I really hope this helps me gain more control over my thoughts and reduce the constant worry,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and I’m trying different therapies to find what works. My therapist suggested starting with CBT as it’s effective for managing anxiety symptoms. I really hope this helps me gain more control over my thoughts and reduce the constant worry.
+
+EXPECTATION:
+I really hope this helps me gain more control over my thoughts and reduce the constant worry"
+56de71d6-b7a9-41a2-b652-71afa3e3c580,cancer,fewshot,"I’ve been dealing with breast cancer for a while now, and the chemotherapy has been tough on my body. My oncologist said that it should help shrink the tumor, but I’m not sure if it will work this time around. The side effects are really hard to deal with, and I just want things to get better soon.",I’m not sure if it will work this time around,negative,low,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with breast cancer for a while now, and the chemotherapy has been tough on my body. My oncologist said that it should help shrink the tumor, but I’m not sure if it will work this time around. The side effects are really hard to deal with, and I just want things to get better soon.
+
+EXPECTATION:
+I’m not sure if it will work this time around"
+969ee0de-fd77-4fa9-9f14-7e2c30bee333,askdocs,fewshot,"I’ve been dealing with PCOS for a few years now, and trying to manage the symptoms has been tough. My dermatologist prescribed spironolactone hoping it would reduce my acne, but I’m not sure if it will work for me. I just started taking it and am waiting to see what happens.",I’m not sure if it will work for me,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with PCOS for a few years now, and trying to manage the symptoms has been tough. My dermatologist prescribed spironolactone hoping it would reduce my acne, but I’m not sure if it will work for me. I just started taking it and am waiting to see what happens.
+
+EXPECTATION:
+I’m not sure if it will work for me"
+f38a4dba-176c-4229-b319-c665662d5625,chronicillness,fewshot,"I’ve been dealing with chronic migraines for years now, and I’m trying different treatments to find what works. My neurologist recently prescribed me topiramate, hoping it will reduce the frequency of my headaches. I really need this to work because managing my daily activities has become so challenging. Any advice or experiences would be greatly appreciated.",hoping it will reduce the frequency of my headaches,positive,medium,prospective,professional,synthetic,"POST:
+I’ve been dealing with chronic migraines for years now, and I’m trying different treatments to find what works. My neurologist recently prescribed me topiramate, hoping it will reduce the frequency of my headaches. I really need this to work because managing my daily activities has become so challenging. Any advice or experiences would be greatly appreciated.
+
+EXPECTATION:
+hoping it will reduce the frequency of my headaches"
+05306da5-7d86-445c-9838-d0f6caa67299,diabetes,fewshot,"I’ve had type 2 diabetes for a few years now, and I’m trying different medications to find what works best. My endocrinologist suggested starting with metformin, so I’m hoping it will help control my blood sugar levels better than the last one did. Fingers crossed!",I’m hoping it will help control my blood sugar levels better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve had type 2 diabetes for a few years now, and I’m trying different medications to find what works best. My endocrinologist suggested starting with metformin, so I’m hoping it will help control my blood sugar levels better than the last one did. Fingers crossed!
+
+EXPECTATION:
+I’m hoping it will help control my blood sugar levels better"
+c8e1fc68-d1f8-4add-97f0-15bb32ff8ef8,medical_advice,fewshot,"I’ve been having trouble with my type 2 diabetes, and my doctor prescribed metformin. I’m hoping it will help manage my blood sugar levels better, especially since the last medication didn’t work as well for me. Fingers crossed!",I’m hoping it will help manage my blood sugar levels better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been having trouble with my type 2 diabetes, and my doctor prescribed metformin. I’m hoping it will help manage my blood sugar levels better, especially since the last medication didn’t work as well for me. Fingers crossed!
+
+EXPECTATION:
+I’m hoping it will help manage my blood sugar levels better"
+a7d190ea-01cc-421a-a048-33bf79319b0f,pcos,fewshot,"I've been dealing with PCOS for a few years now, and it's really impacted my daily life. I started taking metformin about three months ago after talking to my gynecologist, who said it could help regulate my periods and reduce some of the other symptoms like acne. So far, things haven't improved much, which is frustrating. Hopefully, with time, this will start working better.","Hopefully, with time, this will start working better",positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with PCOS for a few years now, and it's really impacted my daily life. I started taking metformin about three months ago after talking to my gynecologist, who said it could help regulate my periods and reduce some of the other symptoms like acne. So far, things haven't improved much, which is frustrating. Hopefully, with time, this will start working better.
+
+EXPECTATION:
+Hopefully, with time, this will start working better"
+3f3f9fa5-7603-4286-87f7-97f912f09c61,mentalhealth,fewshot,"I've been dealing with chronic insomnia for years, and I started taking zolpidem a few weeks ago. At first, it seemed like nothing was helping, but now I'm hoping that this new medication will finally give me the relief I need to get through my days without feeling exhausted all the time.",I'm hoping that this new medication will finally give me the relief I need,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with chronic insomnia for years, and I started taking zolpidem a few weeks ago. At first, it seemed like nothing was helping, but now I'm hoping that this new medication will finally give me the relief I need to get through my days without feeling exhausted all the time.
+
+EXPECTATION:
+I'm hoping that this new medication will finally give me the relief I need"
+ba2beab1-c4e3-4eb1-a061-b8c8bb589f29,cancer,fewshot,"I've been dealing with breast cancer for a few months now, and the chemotherapy has been pretty tough on my body. My doctor said it should help shrink the tumor, but I’m not sure if it will work as well as expected. I just want to feel better soon.",I’m not sure if it will work as well as expected,neutral,low,prospective,not_specified,synthetic,"POST:
+I've been dealing with breast cancer for a few months now, and the chemotherapy has been pretty tough on my body. My doctor said it should help shrink the tumor, but I’m not sure if it will work as well as expected. I just want to feel better soon.
+
+EXPECTATION:
+I’m not sure if it will work as well as expected"
+810f3bcd-33a0-43b9-9771-b1d66b2f4d10,ptsd,fewshot,"I’ve been struggling with PTSD for a while now, and my therapist suggested I try EMDR therapy. It’s scary to think about, but I’m hoping it will help me process some of the trauma from my past. I just started last week, so we’ll see how it goes. Any advice or personal stories would be really helpful.",I’m hoping it will help me process some of the trauma from my past,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with PTSD for a while now, and my therapist suggested I try EMDR therapy. It’s scary to think about, but I’m hoping it will help me process some of the trauma from my past. I just started last week, so we’ll see how it goes. Any advice or personal stories would be really helpful.
+
+EXPECTATION:
+I’m hoping it will help me process some of the trauma from my past"
+19f45afc-a362-4f6c-831a-6ef26d94e167,medical_advice,fewshot,"I've been struggling with PCOS for years and have tried a few different medications, but none of them seem to work as well as they're supposed to. I started metformin last month hoping it would help regulate my periods and reduce some of the symptoms like acne and weight gain. So far, there's not much change, which is making me doubt its effectiveness for me.",hoping it would help regulate my periods and reduce some of the symptoms like acne and weight gain,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with PCOS for years and have tried a few different medications, but none of them seem to work as well as they're supposed to. I started metformin last month hoping it would help regulate my periods and reduce some of the symptoms like acne and weight gain. So far, there's not much change, which is making me doubt its effectiveness for me.
+
+EXPECTATION:
+hoping it would help regulate my periods and reduce some of the symptoms like acne and weight gain"
+19f45afc-a362-4f6c-831a-6ef26d94e167,medical_advice,fewshot,"I've been struggling with PCOS for years and have tried a few different medications, but none of them seem to work as well as they're supposed to. I started metformin last month hoping it would help regulate my periods and reduce some of the symptoms like acne and weight gain. So far, there's not much change, which is making me doubt its effectiveness for me.","there's not much change, which is making me doubt its effectiveness for me",negative,medium,retrospective,not_specified,synthetic,"POST:
+I've been struggling with PCOS for years and have tried a few different medications, but none of them seem to work as well as they're supposed to. I started metformin last month hoping it would help regulate my periods and reduce some of the symptoms like acne and weight gain. So far, there's not much change, which is making me doubt its effectiveness for me.
+
+EXPECTATION:
+there's not much change, which is making me doubt its effectiveness for me"
+b349c343-ce39-4a24-84fb-d1ad7f849938,medical_advice,fewshot,"I’ve been dealing with PCOS for a few years now, and managing the symptoms has been challenging. My endocrinologist prescribed metformin to help regulate my periods, but I’m not sure it will work as well as she hopes. I just want things to go back to how they were before all this started.",I’m not sure it will work as well as she hopes,negative,medium,prospective,professional,synthetic,"POST:
+I’ve been dealing with PCOS for a few years now, and managing the symptoms has been challenging. My endocrinologist prescribed metformin to help regulate my periods, but I’m not sure it will work as well as she hopes. I just want things to go back to how they were before all this started.
+
+EXPECTATION:
+I’m not sure it will work as well as she hopes"
+20af6dba-a081-4879-96ff-7640d2eca6d1,chronicillness,fewshot,"I’ve been dealing with chronic migraines for years, and I’m trying different treatments to find relief. My neurologist suggested starting on frovatriptan as a preventive measure, but I’m not sure it will work long-term. I hope it helps reduce the frequency of my headaches, though.",I’m not sure it will work long-term,neutral,low,prospective,professional,synthetic,"POST:
+I’ve been dealing with chronic migraines for years, and I’m trying different treatments to find relief. My neurologist suggested starting on frovatriptan as a preventive measure, but I’m not sure it will work long-term. I hope it helps reduce the frequency of my headaches, though.
+
+EXPECTATION:
+I’m not sure it will work long-term"
+f74ab3b7-bbcc-4613-b36d-bafc5a7544a7,diabetes,fewshot,"I've been dealing with type 2 diabetes for a while now and managing my blood sugar has been harder than I expected, especially with diet changes and energy fluctuations throughout the day. My doctor said metformin should help, but I’m not sure it will work as well as the last medication did. This is the first time I’ve been prescribed this medication, and I know it takes time to see changes in blood sugar levels.",I’m not sure it will work as well as the last medication did,negative,medium,retrospective,personal,synthetic,"POST:
+I've been dealing with type 2 diabetes for a while now and managing my blood sugar has been harder than I expected, especially with diet changes and energy fluctuations throughout the day. My doctor said metformin should help, but I’m not sure it will work as well as the last medication did. This is the first time I’ve been prescribed this medication, and I know it takes time to see changes in blood sugar levels.
+
+EXPECTATION:
+I’m not sure it will work as well as the last medication did"
+38df6457-fce5-4416-ab2c-c868e0ed27b1,anxiety,fewshot,"I’ve been dealing with generalized anxiety disorder for years, and I’m trying different therapies to find one that works. Last week, my therapist suggested I try exposure therapy. While I’m a bit nervous about it, I hope it will help me face my fears more effectively. My previous attempts at CBT didn’t fully resolve my symptoms, so I’m cautiously optimistic this time around.",I hope it will help me face my fears more effectively,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with generalized anxiety disorder for years, and I’m trying different therapies to find one that works. Last week, my therapist suggested I try exposure therapy. While I’m a bit nervous about it, I hope it will help me face my fears more effectively. My previous attempts at CBT didn’t fully resolve my symptoms, so I’m cautiously optimistic this time around.
+
+EXPECTATION:
+I hope it will help me face my fears more effectively"
+38df6457-fce5-4416-ab2c-c868e0ed27b1,anxiety,fewshot,"I’ve been dealing with generalized anxiety disorder for years, and I’m trying different therapies to find one that works. Last week, my therapist suggested I try exposure therapy. While I’m a bit nervous about it, I hope it will help me face my fears more effectively. My previous attempts at CBT didn’t fully resolve my symptoms, so I’m cautiously optimistic this time around.",My previous attempts at CBT didn’t fully resolve my symptoms,negative,medium,retrospective,personal,synthetic,"POST:
+I’ve been dealing with generalized anxiety disorder for years, and I’m trying different therapies to find one that works. Last week, my therapist suggested I try exposure therapy. While I’m a bit nervous about it, I hope it will help me face my fears more effectively. My previous attempts at CBT didn’t fully resolve my symptoms, so I’m cautiously optimistic this time around.
+
+EXPECTATION:
+My previous attempts at CBT didn’t fully resolve my symptoms"
+2514a82a-10a9-4173-8d86-d1b0087a9978,anxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and I’m trying different therapies to find what works. Last week, my therapist recommended starting CBT, which I was a bit skeptical about. However, I hope it will finally give me the tools I need to manage my anxiety better. It’s hard to be optimistic after so many failed attempts, but I really want this to make a difference in my life.",I hope it will finally give me the tools I need to manage my anxiety better,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and I’m trying different therapies to find what works. Last week, my therapist recommended starting CBT, which I was a bit skeptical about. However, I hope it will finally give me the tools I need to manage my anxiety better. It’s hard to be optimistic after so many failed attempts, but I really want this to make a difference in my life.
+
+EXPECTATION:
+I hope it will finally give me the tools I need to manage my anxiety better"
+f3ce7389-1075-4ea3-92e5-12f10cefa72c,bipolarreddit,fewshot,"I’ve been struggling with bipolar disorder for years, and the mood swings are exhausting. My therapist suggested I try lithium to stabilize my moods, but I’m not sure if it will work. It’s a big change from my previous medication, which was just an antidepressant. Hopefully, this helps me manage my symptoms better.",I’m not sure if it will work,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with bipolar disorder for years, and the mood swings are exhausting. My therapist suggested I try lithium to stabilize my moods, but I’m not sure if it will work. It’s a big change from my previous medication, which was just an antidepressant. Hopefully, this helps me manage my symptoms better.
+
+EXPECTATION:
+I’m not sure if it will work"
+280b0014-368f-4f19-ba36-69b7919a2001,anxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and I recently started taking sertraline. My therapist recommended it, saying that it should help me manage my symptoms better. However, I’m not sure if this will work for me since I’ve tried a few other medications before without much success.",I’m not sure if this will work for me,neutral,low,prospective,personal,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and I recently started taking sertraline. My therapist recommended it, saying that it should help me manage my symptoms better. However, I’m not sure if this will work for me since I’ve tried a few other medications before without much success.
+
+EXPECTATION:
+I’m not sure if this will work for me"
+a4da11f3-d240-488e-bd99-56f73f876045,depression,fewshot,"I’ve been struggling with depression for a while now, and my therapist suggested I try cognitive behavioral therapy (CBT). While I’m not sure it will work, I hope that by addressing negative thought patterns, I can start to feel better. My previous attempts at medication didn’t seem to help much, so I’m keeping an open mind about this new approach.",I’m not sure it will work,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with depression for a while now, and my therapist suggested I try cognitive behavioral therapy (CBT). While I’m not sure it will work, I hope that by addressing negative thought patterns, I can start to feel better. My previous attempts at medication didn’t seem to help much, so I’m keeping an open mind about this new approach.
+
+EXPECTATION:
+I’m not sure it will work"
+8c2a85ef-62c1-48a4-a514-0b2380115a1c,pcos,fewshot,"I've been dealing with PCOS for years and have tried a few different medications, but nothing seems to work as well as I hoped. My dermatologist prescribed spironolactone last month, hoping it would help reduce my acne. So far, there's not much change, which is disappointing. Maybe it just takes more time or maybe it’s not the right fit for me.",hoping it would help reduce my acne,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with PCOS for years and have tried a few different medications, but nothing seems to work as well as I hoped. My dermatologist prescribed spironolactone last month, hoping it would help reduce my acne. So far, there's not much change, which is disappointing. Maybe it just takes more time or maybe it’s not the right fit for me.
+
+EXPECTATION:
+hoping it would help reduce my acne"
+8c2a85ef-62c1-48a4-a514-0b2380115a1c,pcos,fewshot,"I've been dealing with PCOS for years and have tried a few different medications, but nothing seems to work as well as I hoped. My dermatologist prescribed spironolactone last month, hoping it would help reduce my acne. So far, there's not much change, which is disappointing. Maybe it just takes more time or maybe it’s not the right fit for me.","there's not much change, which is disappointing",negative,high,retrospective,personal,synthetic,"POST:
+I've been dealing with PCOS for years and have tried a few different medications, but nothing seems to work as well as I hoped. My dermatologist prescribed spironolactone last month, hoping it would help reduce my acne. So far, there's not much change, which is disappointing. Maybe it just takes more time or maybe it’s not the right fit for me.
+
+EXPECTATION:
+there's not much change, which is disappointing"
+30e2eda0-07fc-46b7-9f88-9307b775f8fa,anxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and I’m finally starting therapy. My therapist suggested cognitive behavioral therapy (CBT) as a way to help me manage my symptoms better. It’s hard to say if it will work, but I hope this time it really does make a difference in my life.",I hope this time it really does make a difference in my life,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and I’m finally starting therapy. My therapist suggested cognitive behavioral therapy (CBT) as a way to help me manage my symptoms better. It’s hard to say if it will work, but I hope this time it really does make a difference in my life.
+
+EXPECTATION:
+I hope this time it really does make a difference in my life"
+d4f6a5a2-b2ea-4ed4-96a0-454a8ab1c3c9,healthanxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try cognitive behavioral therapy (CBT). I’m not sure if it will help because I’ve tried a few things before that didn’t work out. Hopefully this time it’s different.",I’m not sure if it will help,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try cognitive behavioral therapy (CBT). I’m not sure if it will help because I’ve tried a few things before that didn’t work out. Hopefully this time it’s different.
+
+EXPECTATION:
+I’m not sure if it will help"
+acc8d9a1-94f9-4282-bf8c-cfb6bcdf9f42,pcos,fewshot,"I've been dealing with PCOS for years, and it's been a real struggle. My doctor prescribed metformin to help regulate my periods, but I'm not sure if it will work. I hope it does because managing the symptoms is exhausting.",I hope it does because managing the symptoms is exhausting,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with PCOS for years, and it's been a real struggle. My doctor prescribed metformin to help regulate my periods, but I'm not sure if it will work. I hope it does because managing the symptoms is exhausting.
+
+EXPECTATION:
+I hope it does because managing the symptoms is exhausting"
+7164c7e9-1828-43fe-9e5d-2208ad093e2a,mentalhealth,fewshot,"I've been struggling with anxiety for a while now, and my therapist suggested I try exposure therapy. I’m not sure if it will work, but I hope that by facing my fears gradually, I can start to feel more in control of my anxiety. My doctor said this could really help me, so I'm giving it a shot.",I’m not sure if it will work,neutral,low,prospective,not_specified,synthetic,"POST:
+I've been struggling with anxiety for a while now, and my therapist suggested I try exposure therapy. I’m not sure if it will work, but I hope that by facing my fears gradually, I can start to feel more in control of my anxiety. My doctor said this could really help me, so I'm giving it a shot.
+
+EXPECTATION:
+I’m not sure if it will work"
+39ad45cf-74ad-4c81-999c-646e01079aba,cancer,fewshot,"I’ve been dealing with chronic pain for a while now, and my oncologist suggested trying a new medication called gabapentin. I’m hoping it will help reduce the intensity of my pain so that I can sleep better at night. I know some people have had mixed results, but I really need this to work because constant pain is affecting my quality of life.",I’m hoping it will help reduce the intensity of my pain so that I can sleep better at night,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic pain for a while now, and my oncologist suggested trying a new medication called gabapentin. I’m hoping it will help reduce the intensity of my pain so that I can sleep better at night. I know some people have had mixed results, but I really need this to work because constant pain is affecting my quality of life.
+
+EXPECTATION:
+I’m hoping it will help reduce the intensity of my pain so that I can sleep better at night"
+b6433658-eab0-4b7c-846c-c092b6ff3a44,ptsd,fewshot,"I’ve been struggling with PTSD for years, and every time I start a new therapy, I’m hopeful it will finally give me some relief. However, after several sessions of EMDR, I’m not sure if this is the right path for me. My therapist thinks it’s effective, but my own experiences make me doubt its impact on my anxiety and flashbacks.",I’m hopeful it will finally give me some relief,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with PTSD for years, and every time I start a new therapy, I’m hopeful it will finally give me some relief. However, after several sessions of EMDR, I’m not sure if this is the right path for me. My therapist thinks it’s effective, but my own experiences make me doubt its impact on my anxiety and flashbacks.
+
+EXPECTATION:
+I’m hopeful it will finally give me some relief"
+b6433658-eab0-4b7c-846c-c092b6ff3a44,ptsd,fewshot,"I’ve been struggling with PTSD for years, and every time I start a new therapy, I’m hopeful it will finally give me some relief. However, after several sessions of EMDR, I’m not sure if this is the right path for me. My therapist thinks it’s effective, but my own experiences make me doubt its impact on my anxiety and flashbacks.",I’m not sure if this is the right path for me,negative,medium,retrospective,personal,synthetic,"POST:
+I’ve been struggling with PTSD for years, and every time I start a new therapy, I’m hopeful it will finally give me some relief. However, after several sessions of EMDR, I’m not sure if this is the right path for me. My therapist thinks it’s effective, but my own experiences make me doubt its impact on my anxiety and flashbacks.
+
+EXPECTATION:
+I’m not sure if this is the right path for me"
+0623dfdb-6a3c-4619-93f1-4d896af72485,chronicillness,fewshot,"I’ve been struggling with chronic fatigue for years, and my doctor suggested I try a new medication called modafinil. I’m hoping it will finally give me the energy boost I need to get through my daily tasks without feeling so drained. My friend said it really helped him, but I’m not sure if it’ll work for me since everyone’s experience is different.",I’m hoping it will finally give me the energy boost I need to get through my daily tasks without feeling so drained,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been struggling with chronic fatigue for years, and my doctor suggested I try a new medication called modafinil. I’m hoping it will finally give me the energy boost I need to get through my daily tasks without feeling so drained. My friend said it really helped him, but I’m not sure if it’ll work for me since everyone’s experience is different.
+
+EXPECTATION:
+I’m hoping it will finally give me the energy boost I need to get through my daily tasks without feeling so drained"
+0623dfdb-6a3c-4619-93f1-4d896af72485,chronicillness,fewshot,"I’ve been struggling with chronic fatigue for years, and my doctor suggested I try a new medication called modafinil. I’m hoping it will finally give me the energy boost I need to get through my daily tasks without feeling so drained. My friend said it really helped him, but I’m not sure if it’ll work for me since everyone’s experience is different.",I’m not sure if it’ll work for me since everyone’s experience is different,neutral,low,retrospective,social,synthetic,"POST:
+I’ve been struggling with chronic fatigue for years, and my doctor suggested I try a new medication called modafinil. I’m hoping it will finally give me the energy boost I need to get through my daily tasks without feeling so drained. My friend said it really helped him, but I’m not sure if it’ll work for me since everyone’s experience is different.
+
+EXPECTATION:
+I’m not sure if it’ll work for me since everyone’s experience is different"
+620a6f93-40f7-4a43-aa1d-c091d62c255c,pcos,fewshot,"I've been dealing with PCOS for a few years now, and it's been tough managing the symptoms. I started taking metformin about two months ago after my endocrinologist recommended it. At first, I was hopeful that it would help regulate my periods, but so far, there hasn't been much change. I’m starting to wonder if it’s going to work for me at all.",I’m starting to wonder if it’s going to work for me at all,negative,medium,retrospective,not_specified,synthetic,"POST:
+I've been dealing with PCOS for a few years now, and it's been tough managing the symptoms. I started taking metformin about two months ago after my endocrinologist recommended it. At first, I was hopeful that it would help regulate my periods, but so far, there hasn't been much change. I’m starting to wonder if it’s going to work for me at all.
+
+EXPECTATION:
+I’m starting to wonder if it’s going to work for me at all"
+197f8ee1-100e-4dfa-b6b9-8ae629211c65,ptsd,fewshot,"I've been struggling with PTSD for a while now, and I started EMDR therapy last month. It's tough to open up about my experiences, but I really hope it will help me process them better. My therapist said it might take several sessions before I start seeing results, so I'm just trying to be patient.",I really hope it will help me process them better,positive,high,prospective,not_specified,synthetic,"POST:
+I've been struggling with PTSD for a while now, and I started EMDR therapy last month. It's tough to open up about my experiences, but I really hope it will help me process them better. My therapist said it might take several sessions before I start seeing results, so I'm just trying to be patient.
+
+EXPECTATION:
+I really hope it will help me process them better"
+22fa9d26-595a-4e55-8a07-88172e30c915,bipolarreddit,fewshot,"I've been struggling with bipolar disorder for years, and I’m constantly trying different medications to find one that works. This time, my doctor prescribed lamotrigine, which is supposed to help stabilize my mood swings. I really hope it does this time; the last few treatments haven’t worked out as well as expected.",I really hope it does this time,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with bipolar disorder for years, and I’m constantly trying different medications to find one that works. This time, my doctor prescribed lamotrigine, which is supposed to help stabilize my mood swings. I really hope it does this time; the last few treatments haven’t worked out as well as expected.
+
+EXPECTATION:
+I really hope it does this time"
+712499eb-d201-4077-8bc8-184a3f97321b,cancer,fewshot,"I’ve been diagnosed with breast cancer and am currently undergoing chemotherapy. The side effects are really tough, but I’m hoping the treatment will help shrink the tumor. My oncologist said it might take a few cycles before we see any changes, so I’m trying to stay positive while managing my symptoms.",I’m hoping the treatment will help shrink the tumor,positive,medium,prospective,professional,synthetic,"POST:
+I’ve been diagnosed with breast cancer and am currently undergoing chemotherapy. The side effects are really tough, but I’m hoping the treatment will help shrink the tumor. My oncologist said it might take a few cycles before we see any changes, so I’m trying to stay positive while managing my symptoms.
+
+EXPECTATION:
+I’m hoping the treatment will help shrink the tumor"
+3b37a136-c3bd-4f5b-b3f9-dd174bdcfadf,healthanxiety,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and I started taking sertraline a few weeks ago. My doctor said it should help reduce my panic attacks, but I’m not sure if it will work for me. Hopefully, this helps me manage my symptoms better.",I’m not sure if it will work for me,neutral,low,prospective,personal,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and I started taking sertraline a few weeks ago. My doctor said it should help reduce my panic attacks, but I’m not sure if it will work for me. Hopefully, this helps me manage my symptoms better.
+
+EXPECTATION:
+I’m not sure if it will work for me"
+2912b144-9af1-4bca-a6e2-1704ff0215d0,chronicillness,fewshot,"I’ve been struggling with chronic migraines for years, and my neurologist suggested trying a new medication called topiramate. I’m hoping it will finally give me some relief from the constant pain. I’ve tried so many other treatments that didn’t work out, but maybe this one will be different.",I’m hoping it will finally give me some relief from the constant pain,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with chronic migraines for years, and my neurologist suggested trying a new medication called topiramate. I’m hoping it will finally give me some relief from the constant pain. I’ve tried so many other treatments that didn’t work out, but maybe this one will be different.
+
+EXPECTATION:
+I’m hoping it will finally give me some relief from the constant pain"
+d50082dd-1a53-496b-9ce6-180a32c60599,depression,fewshot,"I’ve been struggling with depression for a while now, and my doctor prescribed me fluoxetine. I really hope it will help me feel better, but I’m not sure if it’ll work since anxiety has also been an issue lately. I just want to get back to enjoying life again.",I really hope it will help me feel better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with depression for a while now, and my doctor prescribed me fluoxetine. I really hope it will help me feel better, but I’m not sure if it’ll work since anxiety has also been an issue lately. I just want to get back to enjoying life again.
+
+EXPECTATION:
+I really hope it will help me feel better"
+315d29c2-74ec-4893-a65b-5490f7c6316e,diabetes,fewshot,"I've been dealing with type 2 diabetes for a while now, and the constant fatigue is really getting to me. My doctor recommended starting insulin therapy because my A1C levels have been stubbornly high despite lifestyle changes. I’m hoping it will finally give me more energy during the day and help stabilize my blood sugar better.",I’m hoping it will finally give me more energy during the day and help stabilize my blood sugar better,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with type 2 diabetes for a while now, and the constant fatigue is really getting to me. My doctor recommended starting insulin therapy because my A1C levels have been stubbornly high despite lifestyle changes. I’m hoping it will finally give me more energy during the day and help stabilize my blood sugar better.
+
+EXPECTATION:
+I’m hoping it will finally give me more energy during the day and help stabilize my blood sugar better"
+e19b4383-2261-4935-8baa-992d50b9a376,cancer,fewshot,"I've been dealing with chronic pain for years, and my oncologist prescribed me oxycodone to help manage it. I’m not sure if it will work as well as the previous medication did. It’s hard to be optimistic after so many failed attempts at finding relief.",I’m not sure if it will work as well as the previous medication did,neutral,low,prospective,not_specified,synthetic,"POST:
+I've been dealing with chronic pain for years, and my oncologist prescribed me oxycodone to help manage it. I’m not sure if it will work as well as the previous medication did. It’s hard to be optimistic after so many failed attempts at finding relief.
+
+EXPECTATION:
+I’m not sure if it will work as well as the previous medication did"
+10d5269d-b608-4f2e-9372-76ac662167a3,cancer,fewshot,"I was diagnosed with breast cancer a few months ago, and since then I’ve been going through chemotherapy. The treatment is tough, but my oncologist said it should help shrink the tumor and increase my chances of remission. However, I’m not sure how well this will work for me. I just hope that everything goes as planned.",I’m not sure how well this will work for me,neutral,low,prospective,not_specified,synthetic,"POST:
+I was diagnosed with breast cancer a few months ago, and since then I’ve been going through chemotherapy. The treatment is tough, but my oncologist said it should help shrink the tumor and increase my chances of remission. However, I’m not sure how well this will work for me. I just hope that everything goes as planned.
+
+EXPECTATION:
+I’m not sure how well this will work for me"
+f5100b51-007c-4a55-bf7b-8d144e0c1732,mentalhealth,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try cognitive behavioral therapy (CBT). While I’m hopeful it will help me manage my symptoms better, I also have some doubts. I just don’t know if this is the right approach for me given how severe my anxiety can be sometimes.",I’m hopeful it will help me manage my symptoms better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try cognitive behavioral therapy (CBT). While I’m hopeful it will help me manage my symptoms better, I also have some doubts. I just don’t know if this is the right approach for me given how severe my anxiety can be sometimes.
+
+EXPECTATION:
+I’m hopeful it will help me manage my symptoms better"
+f5100b51-007c-4a55-bf7b-8d144e0c1732,mentalhealth,fewshot,"I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try cognitive behavioral therapy (CBT). While I’m hopeful it will help me manage my symptoms better, I also have some doubts. I just don’t know if this is the right approach for me given how severe my anxiety can be sometimes.",I also have some doubts,negative,low,retrospective,not_specified,synthetic,"POST:
+I’ve been struggling with generalized anxiety disorder for years, and my therapist suggested I try cognitive behavioral therapy (CBT). While I’m hopeful it will help me manage my symptoms better, I also have some doubts. I just don’t know if this is the right approach for me given how severe my anxiety can be sometimes.
+
+EXPECTATION:
+I also have some doubts"
+8981b2db-f6bc-4887-8eac-0620a7b835fc,ptsd,fewshot,"I’ve been dealing with PTSD for years, and the therapy my therapist recommended has me a bit worried. I’m hoping it will help me manage my flashbacks better, but I’m not sure if it’s going to work since I’ve tried so many other things without much success.",I’m hoping it will help me manage my flashbacks better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with PTSD for years, and the therapy my therapist recommended has me a bit worried. I’m hoping it will help me manage my flashbacks better, but I’m not sure if it’s going to work since I’ve tried so many other things without much success.
+
+EXPECTATION:
+I’m hoping it will help me manage my flashbacks better"
+8981b2db-f6bc-4887-8eac-0620a7b835fc,ptsd,fewshot,"I’ve been dealing with PTSD for years, and the therapy my therapist recommended has me a bit worried. I’m hoping it will help me manage my flashbacks better, but I’m not sure if it’s going to work since I’ve tried so many other things without much success.",I’m not sure if it’s going to work,neutral,low,retrospective,not_specified,synthetic,"POST:
+I’ve been dealing with PTSD for years, and the therapy my therapist recommended has me a bit worried. I’m hoping it will help me manage my flashbacks better, but I’m not sure if it’s going to work since I’ve tried so many other things without much success.
+
+EXPECTATION:
+I’m not sure if it’s going to work"
+3172fc20-2c36-4048-a4a5-55f25a9acca9,bipolarreddit,fewshot,"I've been struggling with bipolar disorder for years, and every time my doctor prescribes a new medication, I'm hopeful but not sure if it will work. This time, they prescribed lamotrigine, which has worked wonders for some of my friends. I’m really hoping this one does the same for me, but I can’t help feeling skeptical given past experiences with other treatments that didn't last long.",I’m really hoping this one does the same for me,positive,medium,prospective,personal,synthetic,"POST:
+I've been struggling with bipolar disorder for years, and every time my doctor prescribes a new medication, I'm hopeful but not sure if it will work. This time, they prescribed lamotrigine, which has worked wonders for some of my friends. I’m really hoping this one does the same for me, but I can’t help feeling skeptical given past experiences with other treatments that didn't last long.
+
+EXPECTATION:
+I’m really hoping this one does the same for me"
+3172fc20-2c36-4048-a4a5-55f25a9acca9,bipolarreddit,fewshot,"I've been struggling with bipolar disorder for years, and every time my doctor prescribes a new medication, I'm hopeful but not sure if it will work. This time, they prescribed lamotrigine, which has worked wonders for some of my friends. I’m really hoping this one does the same for me, but I can’t help feeling skeptical given past experiences with other treatments that didn't last long.",but I can’t help feeling skeptical given past experiences with other treatments that didn't last long,negative,medium,retrospective,personal,synthetic,"POST:
+I've been struggling with bipolar disorder for years, and every time my doctor prescribes a new medication, I'm hopeful but not sure if it will work. This time, they prescribed lamotrigine, which has worked wonders for some of my friends. I’m really hoping this one does the same for me, but I can’t help feeling skeptical given past experiences with other treatments that didn't last long.
+
+EXPECTATION:
+but I can’t help feeling skeptical given past experiences with other treatments that didn't last long"
+e475bba5-8983-464a-8352-17f6c578b774,bipolarreddit,fewshot,"I’ve been struggling with bipolar disorder for a few years now, and I’m trying various treatments to find something that works. My psychiatrist suggested I try lamotrigine, which is new to me compared to my previous medications like sertraline. I really hope it helps stabilize my moods, but I’m not sure if it will be the magic bullet. Any experiences or advice would be appreciated.",I really hope it helps stabilize my moods,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with bipolar disorder for a few years now, and I’m trying various treatments to find something that works. My psychiatrist suggested I try lamotrigine, which is new to me compared to my previous medications like sertraline. I really hope it helps stabilize my moods, but I’m not sure if it will be the magic bullet. Any experiences or advice would be appreciated.
+
+EXPECTATION:
+I really hope it helps stabilize my moods"
+a26ad5c8-6fc6-478e-871e-150b33be43bc,mentalhealth,zeroshot,"I’ve been taking sertraline for my generalized anxiety disorder, and I’m hoping it will help me manage social situations better. But honestly, I’m not sure if it’s going to work this time around. My last therapist said CBT was the way to go, but I feel like nothing really helps in the long term. Hopefully, this one sticks though.",I’m hoping it will help me manage social situations better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, and I’m hoping it will help me manage social situations better. But honestly, I’m not sure if it’s going to work this time around. My last therapist said CBT was the way to go, but I feel like nothing really helps in the long term. Hopefully, this one sticks though.
+
+EXPECTATION:
+I’m hoping it will help me manage social situations better"
+a26ad5c8-6fc6-478e-871e-150b33be43bc,mentalhealth,zeroshot,"I’ve been taking sertraline for my generalized anxiety disorder, and I’m hoping it will help me manage social situations better. But honestly, I’m not sure if it’s going to work this time around. My last therapist said CBT was the way to go, but I feel like nothing really helps in the long term. Hopefully, this one sticks though.",I’m not sure if it’s going to work this time around,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been taking sertraline for my generalized anxiety disorder, and I’m hoping it will help me manage social situations better. But honestly, I’m not sure if it’s going to work this time around. My last therapist said CBT was the way to go, but I feel like nothing really helps in the long term. Hopefully, this one sticks though.
+
+EXPECTATION:
+I’m not sure if it’s going to work this time around"
+2d6b9cc8-31b8-40b1-8b2c-ac5ef2534192,chronicillness,zeroshot,"I’ve been dealing with chronic fatigue for years, and my rheumatologist prescribed me prednisone to help manage it. I’m not sure if it will work, but I hope it does because I really need some relief from the constant exhaustion. My doctor said it might take a few weeks to see results, so we’ll just have to wait and see how it goes.","I’m not sure if it will work, but I hope it does because I really need some relief from the constant exhaustion",neutral,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with chronic fatigue for years, and my rheumatologist prescribed me prednisone to help manage it. I’m not sure if it will work, but I hope it does because I really need some relief from the constant exhaustion. My doctor said it might take a few weeks to see results, so we’ll just have to wait and see how it goes.
+
+EXPECTATION:
+I’m not sure if it will work, but I hope it does because I really need some relief from the constant exhaustion"
+baf69dc5-0795-449d-a24c-6fa043fc265e,cancer,zeroshot,"I’ve been dealing with breast cancer for a while now, and I’m trying to stay positive. My oncologist prescribed tamoxifen to help manage my estrogen levels and reduce the risk of recurrence. While I hope it works, I can’t shake the feeling that maybe this is just another thing they’re throwing at me without much proof. Hopefully, it will make a difference, but I’m not sure if it’s worth all the side effects.",I’m not sure if it’s worth all the side effects,negative,low,retrospective,personal,synthetic,"POST:
+I’ve been dealing with breast cancer for a while now, and I’m trying to stay positive. My oncologist prescribed tamoxifen to help manage my estrogen levels and reduce the risk of recurrence. While I hope it works, I can’t shake the feeling that maybe this is just another thing they’re throwing at me without much proof. Hopefully, it will make a difference, but I’m not sure if it’s worth all the side effects.
+
+EXPECTATION:
+I’m not sure if it’s worth all the side effects"
+aea84a5d-e8d2-42a0-8efc-0045035fc170,chronicillness,zeroshot,"I've been dealing with chronic fatigue for years, and my doctor prescribed me modafinil. I really hope it will help me stay awake during the day without all the side effects of Adderall. I tried that once and felt wired and anxious the whole time. Fingers crossed this is a better option.",I really hope it will help me stay awake during the day without all the side effects of Adderall,positive,high,prospective,not_specified,synthetic,"POST:
+I've been dealing with chronic fatigue for years, and my doctor prescribed me modafinil. I really hope it will help me stay awake during the day without all the side effects of Adderall. I tried that once and felt wired and anxious the whole time. Fingers crossed this is a better option.
+
+EXPECTATION:
+I really hope it will help me stay awake during the day without all the side effects of Adderall"
+0a8b9b9c-b498-44cb-9c9e-f8c900e8fd1f,askdocs,zeroshot,"I’ve been dealing with chronic migraines for years and my doctor prescribed a new medication called frovatriptan. I’m hoping it will finally provide some relief, but I can’t help feeling that maybe this is just another drug that won't work like the others did in the past.",I’m hoping it will finally provide some relief,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic migraines for years and my doctor prescribed a new medication called frovatriptan. I’m hoping it will finally provide some relief, but I can’t help feeling that maybe this is just another drug that won't work like the others did in the past.
+
+EXPECTATION:
+I’m hoping it will finally provide some relief"
+0a8b9b9c-b498-44cb-9c9e-f8c900e8fd1f,askdocs,zeroshot,"I’ve been dealing with chronic migraines for years and my doctor prescribed a new medication called frovatriptan. I’m hoping it will finally provide some relief, but I can’t help feeling that maybe this is just another drug that won't work like the others did in the past.",but I can’t help feeling that maybe this is just another drug that won't work like the others did in the past,negative,low,retrospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic migraines for years and my doctor prescribed a new medication called frovatriptan. I’m hoping it will finally provide some relief, but I can’t help feeling that maybe this is just another drug that won't work like the others did in the past.
+
+EXPECTATION:
+but I can’t help feeling that maybe this is just another drug that won't work like the others did in the past"
+8f5d3f4e-a726-4394-8014-b59044bca91a,depression,zeroshot,"I’ve been taking escitalopram for a few weeks now, and I’m really hoping it starts to lift my mood. My doctor prescribed it because of persistent low mood and anxiety, but so far, I just feel like nothing’s changed. Hopefully things improve soon though, I just can’t keep feeling this way anymore.",I’m really hoping it starts to lift my mood,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been taking escitalopram for a few weeks now, and I’m really hoping it starts to lift my mood. My doctor prescribed it because of persistent low mood and anxiety, but so far, I just feel like nothing’s changed. Hopefully things improve soon though, I just can’t keep feeling this way anymore.
+
+EXPECTATION:
+I’m really hoping it starts to lift my mood"
+8f5d3f4e-a726-4394-8014-b59044bca91a,depression,zeroshot,"I’ve been taking escitalopram for a few weeks now, and I’m really hoping it starts to lift my mood. My doctor prescribed it because of persistent low mood and anxiety, but so far, I just feel like nothing’s changed. Hopefully things improve soon though, I just can’t keep feeling this way anymore.","but so far, I just feel like nothing’s changed",neutral,low,retrospective,not_specified,synthetic,"POST:
+I’ve been taking escitalopram for a few weeks now, and I’m really hoping it starts to lift my mood. My doctor prescribed it because of persistent low mood and anxiety, but so far, I just feel like nothing’s changed. Hopefully things improve soon though, I just can’t keep feeling this way anymore.
+
+EXPECTATION:
+but so far, I just feel like nothing’s changed"
+6270c0c7-6b91-4b81-a2b3-1fdf1c96183e,cancer,zeroshot,"I was diagnosed with breast cancer a few months ago and started chemotherapy. My oncologist said it would help reduce tumor size, but I’m not sure if it will work for me. I’ve been feeling really down about this whole process, and I hope it does make a difference in my recovery journey.",I’m not sure if it will work for me,neutral,low,retrospective,personal,synthetic,"POST:
+I was diagnosed with breast cancer a few months ago and started chemotherapy. My oncologist said it would help reduce tumor size, but I’m not sure if it will work for me. I’ve been feeling really down about this whole process, and I hope it does make a difference in my recovery journey.
+
+EXPECTATION:
+I’m not sure if it will work for me"
+692b77d0-1788-4af1-b341-6f9bd6677f41,chronicillness,zeroshot,"I've been dealing with chronic fatigue for years, and my rheumatologist prescribed me methotrexate to manage my autoimmune arthritis. I really hope it will start reducing my exhaustion levels soon. It’s been so hard trying to keep up with daily activities without feeling completely drained all the time. Hopefully this helps me regain some energy.",I really hope it will start reducing my exhaustion levels soon,positive,high,prospective,not_specified,synthetic,"POST:
+I've been dealing with chronic fatigue for years, and my rheumatologist prescribed me methotrexate to manage my autoimmune arthritis. I really hope it will start reducing my exhaustion levels soon. It’s been so hard trying to keep up with daily activities without feeling completely drained all the time. Hopefully this helps me regain some energy.
+
+EXPECTATION:
+I really hope it will start reducing my exhaustion levels soon"
+491de193-1a5f-4972-9e6f-9952e84f9f9b,cancer,zeroshot,"I've been dealing with breast cancer for a while now, and my oncologist suggested starting chemotherapy. I’m not sure if it will help much, but I hope it does. The side effects are scary, though. My mom said some people feel better after chemo, but others don’t really notice any difference. We'll see how it goes.","I’m not sure if it will help much, but I hope it does",neutral,medium,prospective,personal,synthetic,"POST:
+I've been dealing with breast cancer for a while now, and my oncologist suggested starting chemotherapy. I’m not sure if it will help much, but I hope it does. The side effects are scary, though. My mom said some people feel better after chemo, but others don’t really notice any difference. We'll see how it goes.
+
+EXPECTATION:
+I’m not sure if it will help much, but I hope it does"
+5e8977ad-5ce3-48bd-bc3b-e05211be7aa6,healthanxiety,zeroshot,"I’ve been dealing with health anxiety for years, and my therapist suggested I try cognitive behavioral therapy (CBT). I’m not sure it will help me stop catastrophizing every little symptom. Hopefully this helps, but I have a lot of doubts about whether it can really change my mindset.",I’m not sure it will help me stop catastrophizing every little symptom,negative,low,retrospective,personal,synthetic,"POST:
+I’ve been dealing with health anxiety for years, and my therapist suggested I try cognitive behavioral therapy (CBT). I’m not sure it will help me stop catastrophizing every little symptom. Hopefully this helps, but I have a lot of doubts about whether it can really change my mindset.
+
+EXPECTATION:
+I’m not sure it will help me stop catastrophizing every little symptom"
+ca098ea3-5b6d-4285-b381-ce0b8d9723bd,diabetes,zeroshot,"I've been trying to manage my type 2 diabetes with metformin, but I'm not sure it's doing much. My A1C hasn't improved as much as I hoped after three months. I’m really worried about the long-term effects of this medication on my kidneys and liver, especially since I already have some kidney issues from high blood pressure.",I'm not sure it's doing much,neutral,low,retrospective,not_specified,synthetic,"POST:
+I've been trying to manage my type 2 diabetes with metformin, but I'm not sure it's doing much. My A1C hasn't improved as much as I hoped after three months. I’m really worried about the long-term effects of this medication on my kidneys and liver, especially since I already have some kidney issues from high blood pressure.
+
+EXPECTATION:
+I'm not sure it's doing much"
+ca098ea3-5b6d-4285-b381-ce0b8d9723bd,diabetes,zeroshot,"I've been trying to manage my type 2 diabetes with metformin, but I'm not sure it's doing much. My A1C hasn't improved as much as I hoped after three months. I’m really worried about the long-term effects of this medication on my kidneys and liver, especially since I already have some kidney issues from high blood pressure.",I’m really worried about the long-term effects of this medication on my kidneys and liver,negative,high,prospective,personal,synthetic,"POST:
+I've been trying to manage my type 2 diabetes with metformin, but I'm not sure it's doing much. My A1C hasn't improved as much as I hoped after three months. I’m really worried about the long-term effects of this medication on my kidneys and liver, especially since I already have some kidney issues from high blood pressure.
+
+EXPECTATION:
+I’m really worried about the long-term effects of this medication on my kidneys and liver"
+63993bd1-cf25-4aaa-b8d0-d3b900a412ff,healthanxiety,zeroshot,"I’ve been dealing with health anxiety for years, and my doctor prescribed sertraline to help manage my symptoms. I really hope it works because I’m so tired of constantly worrying about my health. It’s like a never-ending cycle where every little thing makes me panic. Hopefully this helps me break out of that pattern.",I really hope it works,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with health anxiety for years, and my doctor prescribed sertraline to help manage my symptoms. I really hope it works because I’m so tired of constantly worrying about my health. It’s like a never-ending cycle where every little thing makes me panic. Hopefully this helps me break out of that pattern.
+
+EXPECTATION:
+I really hope it works"
+288cc855-42c9-41b5-9778-116e47657e18,cancer,zeroshot,"I was diagnosed with breast cancer last month and started chemotherapy. My oncologist said doxorubicin should shrink my tumor, but I’m not sure it will work this time around after all the side effects from my previous treatment. Hopefully, this time it’s different and I can get through it better than before.",I’m not sure it will work this time around after all the side effects from my previous treatment,negative,low,retrospective,personal,synthetic,"POST:
+I was diagnosed with breast cancer last month and started chemotherapy. My oncologist said doxorubicin should shrink my tumor, but I’m not sure it will work this time around after all the side effects from my previous treatment. Hopefully, this time it’s different and I can get through it better than before.
+
+EXPECTATION:
+I’m not sure it will work this time around after all the side effects from my previous treatment"
+288cc855-42c9-41b5-9778-116e47657e18,cancer,zeroshot,"I was diagnosed with breast cancer last month and started chemotherapy. My oncologist said doxorubicin should shrink my tumor, but I’m not sure it will work this time around after all the side effects from my previous treatment. Hopefully, this time it’s different and I can get through it better than before.","Hopefully, this time it’s different and I can get through it better than before",positive,medium,prospective,self_efficacy,synthetic,"POST:
+I was diagnosed with breast cancer last month and started chemotherapy. My oncologist said doxorubicin should shrink my tumor, but I’m not sure it will work this time around after all the side effects from my previous treatment. Hopefully, this time it’s different and I can get through it better than before.
+
+EXPECTATION:
+Hopefully, this time it’s different and I can get through it better than before"
+c375842b-9d0f-4a60-acb4-1e4e1a1d7c6a,ptsd,zeroshot,"I started EMDR therapy for my PTSD, and I’m really hoping it helps me process some of those old traumas. I’ve tried talk therapy before but nothing seemed to stick. Fingers crossed this time around will be different.",I’m really hoping it helps me process some of those old traumas,positive,medium,prospective,not_specified,synthetic,"POST:
+I started EMDR therapy for my PTSD, and I’m really hoping it helps me process some of those old traumas. I’ve tried talk therapy before but nothing seemed to stick. Fingers crossed this time around will be different.
+
+EXPECTATION:
+I’m really hoping it helps me process some of those old traumas"
+0fde1715-b3c6-4809-957e-e02f08796a26,askdocs,zeroshot,"I’ve been dealing with chronic insomnia for years and my doctor prescribed zolpidem. I’m hoping it will finally help me get some rest, but I can’t shake this fear that it might make things worse. My friend said she had bad side effects, so I’m a bit worried about taking it.",I’m hoping it will finally help me get some rest,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic insomnia for years and my doctor prescribed zolpidem. I’m hoping it will finally help me get some rest, but I can’t shake this fear that it might make things worse. My friend said she had bad side effects, so I’m a bit worried about taking it.
+
+EXPECTATION:
+I’m hoping it will finally help me get some rest"
+0fde1715-b3c6-4809-957e-e02f08796a26,askdocs,zeroshot,"I’ve been dealing with chronic insomnia for years and my doctor prescribed zolpidem. I’m hoping it will finally help me get some rest, but I can’t shake this fear that it might make things worse. My friend said she had bad side effects, so I’m a bit worried about taking it.",I can’t shake this fear that it might make things worse,negative,medium,prospective,social,synthetic,"POST:
+I’ve been dealing with chronic insomnia for years and my doctor prescribed zolpidem. I’m hoping it will finally help me get some rest, but I can’t shake this fear that it might make things worse. My friend said she had bad side effects, so I’m a bit worried about taking it.
+
+EXPECTATION:
+I can’t shake this fear that it might make things worse"
+04925ed6-3261-46dc-b7e1-d9ad6a3cb487,pcos,zeroshot,"I’ve been dealing with PCOS for years and my endocrinologist prescribed metformin to help regulate my periods. I’m really hoping it will make a difference, but I can’t help worrying if it’s going to be enough.",I’m really hoping it will make a difference,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with PCOS for years and my endocrinologist prescribed metformin to help regulate my periods. I’m really hoping it will make a difference, but I can’t help worrying if it’s going to be enough.
+
+EXPECTATION:
+I’m really hoping it will make a difference"
+7d4efd94-17ef-432c-b6a7-860cfb190f00,anxiety,zeroshot,"I've been taking sertraline for a few weeks now, and I’m really hoping it starts to kick in soon. My anxiety is still overwhelming, but I believe this will help me manage better. Fingers crossed!",I’m really hoping it starts to kick in soon,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been taking sertraline for a few weeks now, and I’m really hoping it starts to kick in soon. My anxiety is still overwhelming, but I believe this will help me manage better. Fingers crossed!
+
+EXPECTATION:
+I’m really hoping it starts to kick in soon"
+98222773-58e7-4c2f-ad1b-c27e713ca8a6,cancer,zeroshot,"I’ve been dealing with breast cancer for a while now, and I’m trying to stay positive. My oncologist prescribed tamoxifen to help reduce my risk of recurrence, but I can’t shake this fear that it might not work. Hopefully, it helps me feel more secure about the future.","Hopefully, it helps me feel more secure about the future",positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with breast cancer for a while now, and I’m trying to stay positive. My oncologist prescribed tamoxifen to help reduce my risk of recurrence, but I can’t shake this fear that it might not work. Hopefully, it helps me feel more secure about the future.
+
+EXPECTATION:
+Hopefully, it helps me feel more secure about the future"
+357816ab-e677-4188-8a93-bade3a7958cd,ptsd,zeroshot,"I’ve been dealing with PTSD for years and I’m finally starting CBT. My therapist said it should help me manage my flashbacks, but I’m not sure if it will work this time around after all the other therapies I’ve tried. Hopefully, this helps me regain some control over my life.",I’m not sure if it will work this time around after all the other therapies I’ve tried,neutral,low,retrospective,personal,synthetic,"POST:
+I’ve been dealing with PTSD for years and I’m finally starting CBT. My therapist said it should help me manage my flashbacks, but I’m not sure if it will work this time around after all the other therapies I’ve tried. Hopefully, this helps me regain some control over my life.
+
+EXPECTATION:
+I’m not sure if it will work this time around after all the other therapies I’ve tried"
+357816ab-e677-4188-8a93-bade3a7958cd,ptsd,zeroshot,"I’ve been dealing with PTSD for years and I’m finally starting CBT. My therapist said it should help me manage my flashbacks, but I’m not sure if it will work this time around after all the other therapies I’ve tried. Hopefully, this helps me regain some control over my life.","Hopefully, this helps me regain some control over my life",positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with PTSD for years and I’m finally starting CBT. My therapist said it should help me manage my flashbacks, but I’m not sure if it will work this time around after all the other therapies I’ve tried. Hopefully, this helps me regain some control over my life.
+
+EXPECTATION:
+Hopefully, this helps me regain some control over my life"
+dba2881d-4bcf-4492-9465-15ba898171bc,ptsd,zeroshot,"I’ve been struggling with flashbacks and nightmares since my deployment, but I’m hoping CBT will finally give me some relief. My therapist said it can take time to see results, so I’m just trying to stay positive. I really hope this helps me manage my symptoms better.",I really hope this helps me manage my symptoms better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with flashbacks and nightmares since my deployment, but I’m hoping CBT will finally give me some relief. My therapist said it can take time to see results, so I’m just trying to stay positive. I really hope this helps me manage my symptoms better.
+
+EXPECTATION:
+I really hope this helps me manage my symptoms better"
+db32a743-cfd7-4abb-8331-228c4f71466c,depression,zeroshot,"I’ve been taking escitalopram for a few weeks now, but I’m not sure if it’s helping much. My doctor said it might improve my mood and energy levels, which is why I started it, but so far, I just feel like nothing has changed. Hopefully, things will get better soon.",I’m not sure if it’s helping much,neutral,low,retrospective,not_specified,synthetic,"POST:
+I’ve been taking escitalopram for a few weeks now, but I’m not sure if it’s helping much. My doctor said it might improve my mood and energy levels, which is why I started it, but so far, I just feel like nothing has changed. Hopefully, things will get better soon.
+
+EXPECTATION:
+I’m not sure if it’s helping much"
+db32a743-cfd7-4abb-8331-228c4f71466c,depression,zeroshot,"I’ve been taking escitalopram for a few weeks now, but I’m not sure if it’s helping much. My doctor said it might improve my mood and energy levels, which is why I started it, but so far, I just feel like nothing has changed. Hopefully, things will get better soon.","Hopefully, things will get better soon",positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been taking escitalopram for a few weeks now, but I’m not sure if it’s helping much. My doctor said it might improve my mood and energy levels, which is why I started it, but so far, I just feel like nothing has changed. Hopefully, things will get better soon.
+
+EXPECTATION:
+Hopefully, things will get better soon"
+59254a75-6299-4b67-b2a1-1e6d3e683c26,pcos,zeroshot,"I've been dealing with PCOS for years and have tried several medications, including metformin. My endocrinologist prescribed meletanotide to help regulate my menstrual cycle, but I’m not sure if it will work. Hopefully, this helps stabilize my hormones and reduces the acne and hair growth that’s been so frustrating.","Hopefully, this helps stabilize my hormones and reduces the acne and hair growth that’s been so frustrating",positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with PCOS for years and have tried several medications, including metformin. My endocrinologist prescribed meletanotide to help regulate my menstrual cycle, but I’m not sure if it will work. Hopefully, this helps stabilize my hormones and reduces the acne and hair growth that’s been so frustrating.
+
+EXPECTATION:
+Hopefully, this helps stabilize my hormones and reduces the acne and hair growth that’s been so frustrating"
+59786ef5-9b65-4ca4-87e2-05a0fd309014,diabetes,zeroshot,"I’ve been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin to help manage my blood sugar levels, and I’m hoping it will finally give me more energy throughout the day. I feel like I’m always tired, even after getting enough sleep, so I really need this to work.",I’m hoping it will finally give me more energy throughout the day,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin to help manage my blood sugar levels, and I’m hoping it will finally give me more energy throughout the day. I feel like I’m always tired, even after getting enough sleep, so I really need this to work.
+
+EXPECTATION:
+I’m hoping it will finally give me more energy throughout the day"
+03911ccf-75f0-46aa-957a-88aab5b06e5b,chronicillness,zeroshot,"I’ve been dealing with chronic fatigue for years, and my doctor prescribed me amitriptyline to help manage it. I really hope this helps me feel more energized during the day. I’ve tried other medications before but they didn’t seem to do much. Hopefully things start improving soon.",I really hope this helps me feel more energized during the day,positive,high,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic fatigue for years, and my doctor prescribed me amitriptyline to help manage it. I really hope this helps me feel more energized during the day. I’ve tried other medications before but they didn’t seem to do much. Hopefully things start improving soon.
+
+EXPECTATION:
+I really hope this helps me feel more energized during the day"
+03911ccf-75f0-46aa-957a-88aab5b06e5b,chronicillness,zeroshot,"I’ve been dealing with chronic fatigue for years, and my doctor prescribed me amitriptyline to help manage it. I really hope this helps me feel more energized during the day. I’ve tried other medications before but they didn’t seem to do much. Hopefully things start improving soon.",Hopefully things start improving soon,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with chronic fatigue for years, and my doctor prescribed me amitriptyline to help manage it. I really hope this helps me feel more energized during the day. I’ve tried other medications before but they didn’t seem to do much. Hopefully things start improving soon.
+
+EXPECTATION:
+Hopefully things start improving soon"
+a9bdc652-efaa-4cbf-9dd8-a0de2bb096e0,ptsd,zeroshot,"I’ve been struggling with flashbacks and anxiety since my deployment. My therapist suggested EMDR, but I’m not sure if it will help me process these memories. Hopefully, this therapy can finally give me some relief from the constant fear.","Hopefully, this therapy can finally give me some relief from the constant fear",positive,medium,prospective,personal,synthetic,"POST:
+I’ve been struggling with flashbacks and anxiety since my deployment. My therapist suggested EMDR, but I’m not sure if it will help me process these memories. Hopefully, this therapy can finally give me some relief from the constant fear.
+
+EXPECTATION:
+Hopefully, this therapy can finally give me some relief from the constant fear"
+66adb5a3-daeb-4552-b5a0-75062e1d7858,pcos,zeroshot,"I've been struggling with PCOS for years, and my endocrinologist prescribed metformin to help regulate my blood sugar. I’m hoping it will also improve my acne and reduce hair growth. Fingers crossed that this time things really do change for the better.",I’m hoping it will also improve my acne and reduce hair growth,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with PCOS for years, and my endocrinologist prescribed metformin to help regulate my blood sugar. I’m hoping it will also improve my acne and reduce hair growth. Fingers crossed that this time things really do change for the better.
+
+EXPECTATION:
+I’m hoping it will also improve my acne and reduce hair growth"
+060e8fe1-f529-4094-9c1c-49d86c2fb8a7,ptsd,zeroshot,"I’ve been struggling with PTSD for years, and I’m finally starting CBT. I really hope it will help me manage my flashbacks better. My therapist said it might take time, but I just need to keep going. Fingers crossed!",I really hope it will help me manage my flashbacks better,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with PTSD for years, and I’m finally starting CBT. I really hope it will help me manage my flashbacks better. My therapist said it might take time, but I just need to keep going. Fingers crossed!
+
+EXPECTATION:
+I really hope it will help me manage my flashbacks better"
+60879605-7f42-48e3-97ae-0d5530c7d444,chronicillness,zeroshot,"I've been dealing with chronic migraines for years, and my neurologist prescribed a new medication called frovatriptan. I'm hoping it will finally provide some relief and allow me to function better at work. I've tried so many treatments already—botox injections, nerve blocks, even acupuncture—but nothing seems to make a lasting difference. Hopefully this time it's different.",I'm hoping it will finally provide some relief and allow me to function better at work,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with chronic migraines for years, and my neurologist prescribed a new medication called frovatriptan. I'm hoping it will finally provide some relief and allow me to function better at work. I've tried so many treatments already—botox injections, nerve blocks, even acupuncture—but nothing seems to make a lasting difference. Hopefully this time it's different.
+
+EXPECTATION:
+I'm hoping it will finally provide some relief and allow me to function better at work"
+5879965b-da63-486e-a02f-4b5863a138ef,ptsd,zeroshot,"I started EMDR therapy for my PTSD after hearing great things from a friend who had it. I really hope this helps me process some of those traumatic memories and reduces my flashbacks. But honestly, I'm not sure if it will make much difference at all. It's been hard to trust in any treatment so far.",I really hope this helps me process some of those traumatic memories and reduces my flashbacks,positive,high,prospective,social,synthetic,"POST:
+I started EMDR therapy for my PTSD after hearing great things from a friend who had it. I really hope this helps me process some of those traumatic memories and reduces my flashbacks. But honestly, I'm not sure if it will make much difference at all. It's been hard to trust in any treatment so far.
+
+EXPECTATION:
+I really hope this helps me process some of those traumatic memories and reduces my flashbacks"
+5879965b-da63-486e-a02f-4b5863a138ef,ptsd,zeroshot,"I started EMDR therapy for my PTSD after hearing great things from a friend who had it. I really hope this helps me process some of those traumatic memories and reduces my flashbacks. But honestly, I'm not sure if it will make much difference at all. It's been hard to trust in any treatment so far.","But honestly, I'm not sure if it will make much difference at all",neutral,low,prospective,personal,synthetic,"POST:
+I started EMDR therapy for my PTSD after hearing great things from a friend who had it. I really hope this helps me process some of those traumatic memories and reduces my flashbacks. But honestly, I'm not sure if it will make much difference at all. It's been hard to trust in any treatment so far.
+
+EXPECTATION:
+But honestly, I'm not sure if it will make much difference at all"
+229d1333-1b0b-4ca9-80aa-734af3e001cf,askdocs,zeroshot,"I started taking metformin for my PCOS and I’m hoping it will regulate my periods. My last cycle was really bad, so I want to see some improvement soon. Fingers crossed!",I’m hoping it will regulate my periods,positive,medium,prospective,not_specified,synthetic,"POST:
+I started taking metformin for my PCOS and I’m hoping it will regulate my periods. My last cycle was really bad, so I want to see some improvement soon. Fingers crossed!
+
+EXPECTATION:
+I’m hoping it will regulate my periods"
+c1aa8be8-4f20-4f9b-b2c9-24ce0ddfb648,anxiety,zeroshot,"I’ve been dealing with generalized anxiety for years and my therapist suggested I try exposure therapy. I hope it helps me face my fears more effectively, but I’m not sure if it will work this time around after all the other treatments I’ve tried before. At least I can try something new, right?",I hope it helps me face my fears more effectively,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with generalized anxiety for years and my therapist suggested I try exposure therapy. I hope it helps me face my fears more effectively, but I’m not sure if it will work this time around after all the other treatments I’ve tried before. At least I can try something new, right?
+
+EXPECTATION:
+I hope it helps me face my fears more effectively"
+c1aa8be8-4f20-4f9b-b2c9-24ce0ddfb648,anxiety,zeroshot,"I’ve been dealing with generalized anxiety for years and my therapist suggested I try exposure therapy. I hope it helps me face my fears more effectively, but I’m not sure if it will work this time around after all the other treatments I’ve tried before. At least I can try something new, right?",I’m not sure if it will work this time around after all the other treatments I’ve tried before,neutral,low,retrospective,personal,synthetic,"POST:
+I’ve been dealing with generalized anxiety for years and my therapist suggested I try exposure therapy. I hope it helps me face my fears more effectively, but I’m not sure if it will work this time around after all the other treatments I’ve tried before. At least I can try something new, right?
+
+EXPECTATION:
+I’m not sure if it will work this time around after all the other treatments I’ve tried before"
+65201d47-5483-4f7a-b4a1-de13d3f41add,diabetes,zeroshot,"I've been trying to manage my type 2 diabetes with metformin, but I’m not sure it’s doing much. My A1C hasn’t changed much since starting the medication, and I feel like my blood sugar levels are still all over the place. Hopefully, adjusting the dosage will help stabilize things.",I’m not sure it’s doing much,negative,low,retrospective,personal,synthetic,"POST:
+I've been trying to manage my type 2 diabetes with metformin, but I’m not sure it’s doing much. My A1C hasn’t changed much since starting the medication, and I feel like my blood sugar levels are still all over the place. Hopefully, adjusting the dosage will help stabilize things.
+
+EXPECTATION:
+I’m not sure it’s doing much"
+65201d47-5483-4f7a-b4a1-de13d3f41add,diabetes,zeroshot,"I've been trying to manage my type 2 diabetes with metformin, but I’m not sure it’s doing much. My A1C hasn’t changed much since starting the medication, and I feel like my blood sugar levels are still all over the place. Hopefully, adjusting the dosage will help stabilize things.","Hopefully, adjusting the dosage will help stabilize things",positive,medium,prospective,not_specified,synthetic,"POST:
+I've been trying to manage my type 2 diabetes with metformin, but I’m not sure it’s doing much. My A1C hasn’t changed much since starting the medication, and I feel like my blood sugar levels are still all over the place. Hopefully, adjusting the dosage will help stabilize things.
+
+EXPECTATION:
+Hopefully, adjusting the dosage will help stabilize things"
+8cdac26a-4e1d-499c-867b-d1a8983322ea,diabetes,zeroshot,"I've been dealing with type 2 diabetes for a few years now, and my endocrinologist recently prescribed metformin. I’ve heard it’s really effective in managing blood sugar levels, so I’m hoping this will finally help me control my symptoms better. Fingers crossed that I can start feeling more energized during the day without the constant fatigue I've been experiencing.",I’m hoping this will finally help me control my symptoms better,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been dealing with type 2 diabetes for a few years now, and my endocrinologist recently prescribed metformin. I’ve heard it’s really effective in managing blood sugar levels, so I’m hoping this will finally help me control my symptoms better. Fingers crossed that I can start feeling more energized during the day without the constant fatigue I've been experiencing.
+
+EXPECTATION:
+I’m hoping this will finally help me control my symptoms better"
+9171c936-7639-41ce-856e-29bd87363803,pcos,zeroshot,"I've been dealing with PCOS for years and have tried several medications, but metformin seemed to help my insulin resistance. However, I'm not sure if it will improve my acne as much as I hoped. Hopefully, this helps me manage both symptoms better in the long run.",I'm not sure if it will improve my acne as much as I hoped,negative,medium,prospective,personal,synthetic,"POST:
+I've been dealing with PCOS for years and have tried several medications, but metformin seemed to help my insulin resistance. However, I'm not sure if it will improve my acne as much as I hoped. Hopefully, this helps me manage both symptoms better in the long run.
+
+EXPECTATION:
+I'm not sure if it will improve my acne as much as I hoped"
+085c8476-3c1e-448b-8f2c-da75471dca16,medical_advice,zeroshot,"I've been dealing with severe anxiety for years, and my doctor prescribed buspirone. I really hope it helps me manage my symptoms better. I’ve tried cognitive behavioral therapy before, but it didn't seem to make much of a difference. Hopefully this time will be different.",I really hope it helps me manage my symptoms better,positive,high,prospective,not_specified,synthetic,"POST:
+I've been dealing with severe anxiety for years, and my doctor prescribed buspirone. I really hope it helps me manage my symptoms better. I’ve tried cognitive behavioral therapy before, but it didn't seem to make much of a difference. Hopefully this time will be different.
+
+EXPECTATION:
+I really hope it helps me manage my symptoms better"
+085c8476-3c1e-448b-8f2c-da75471dca16,medical_advice,zeroshot,"I've been dealing with severe anxiety for years, and my doctor prescribed buspirone. I really hope it helps me manage my symptoms better. I’ve tried cognitive behavioral therapy before, but it didn't seem to make much of a difference. Hopefully this time will be different.","I’ve tried cognitive behavioral therapy before, but it didn't seem to make much of a difference",negative,medium,retrospective,personal,synthetic,"POST:
+I've been dealing with severe anxiety for years, and my doctor prescribed buspirone. I really hope it helps me manage my symptoms better. I’ve tried cognitive behavioral therapy before, but it didn't seem to make much of a difference. Hopefully this time will be different.
+
+EXPECTATION:
+I’ve tried cognitive behavioral therapy before, but it didn't seem to make much of a difference"
+ba12d5d7-9d48-4e06-9667-b52c0ce65563,diabetes,zeroshot,"I’ve been dealing with type 2 diabetes for a few years now, and my doctor prescribed metformin to help manage my blood sugar levels. I’m hoping it will really make a difference in how I feel during the day. Last week, after starting the medication, I noticed some improvements but still have those moments where my energy just crashes. I think this is normal as my body adjusts, but I really hope metformin helps me stay more stable throughout the day.",I’m hoping it will really make a difference in how I feel during the day,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with type 2 diabetes for a few years now, and my doctor prescribed metformin to help manage my blood sugar levels. I’m hoping it will really make a difference in how I feel during the day. Last week, after starting the medication, I noticed some improvements but still have those moments where my energy just crashes. I think this is normal as my body adjusts, but I really hope metformin helps me stay more stable throughout the day.
+
+EXPECTATION:
+I’m hoping it will really make a difference in how I feel during the day"
+ba12d5d7-9d48-4e06-9667-b52c0ce65563,diabetes,zeroshot,"I’ve been dealing with type 2 diabetes for a few years now, and my doctor prescribed metformin to help manage my blood sugar levels. I’m hoping it will really make a difference in how I feel during the day. Last week, after starting the medication, I noticed some improvements but still have those moments where my energy just crashes. I think this is normal as my body adjusts, but I really hope metformin helps me stay more stable throughout the day.","I think this is normal as my body adjusts, but I really hope metformin helps me stay more stable throughout the day",positive,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with type 2 diabetes for a few years now, and my doctor prescribed metformin to help manage my blood sugar levels. I’m hoping it will really make a difference in how I feel during the day. Last week, after starting the medication, I noticed some improvements but still have those moments where my energy just crashes. I think this is normal as my body adjusts, but I really hope metformin helps me stay more stable throughout the day.
+
+EXPECTATION:
+I think this is normal as my body adjusts, but I really hope metformin helps me stay more stable throughout the day"
+f22594eb-7ba8-4cf3-a3ef-7d3f1521bf5d,healthanxiety,zeroshot,"I've been dealing with health anxiety for years, and every time I start a new medication, I hope it will finally give me some peace. My doctor prescribed sertraline this week, and while I'm not sure if it will work, I really need to believe in something positive right now.",I really need to believe in something positive right now,positive,low,prospective,personal,synthetic,"POST:
+I've been dealing with health anxiety for years, and every time I start a new medication, I hope it will finally give me some peace. My doctor prescribed sertraline this week, and while I'm not sure if it will work, I really need to believe in something positive right now.
+
+EXPECTATION:
+I really need to believe in something positive right now"
+a1969a4a-06da-4020-bc2e-8f3ea9575eb8,depression,zeroshot,"I’ve been dealing with depression for a while now, and my therapist suggested I try talk therapy. I’m not sure if it will help me feel better, but I hope so. Last week we started CBT, and I’m really hoping this time around it makes a difference. I’ve tried medication before, but the side effects were too much for me to handle. Maybe this time, with some lifestyle changes, things will improve.","I’m not sure if it will help me feel better, but I hope so",positive,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with depression for a while now, and my therapist suggested I try talk therapy. I’m not sure if it will help me feel better, but I hope so. Last week we started CBT, and I’m really hoping this time around it makes a difference. I’ve tried medication before, but the side effects were too much for me to handle. Maybe this time, with some lifestyle changes, things will improve.
+
+EXPECTATION:
+I’m not sure if it will help me feel better, but I hope so"
+a1969a4a-06da-4020-bc2e-8f3ea9575eb8,depression,zeroshot,"I’ve been dealing with depression for a while now, and my therapist suggested I try talk therapy. I’m not sure if it will help me feel better, but I hope so. Last week we started CBT, and I’m really hoping this time around it makes a difference. I’ve tried medication before, but the side effects were too much for me to handle. Maybe this time, with some lifestyle changes, things will improve.","Maybe this time, with some lifestyle changes, things will improve",positive,low,prospective,self_efficacy,synthetic,"POST:
+I’ve been dealing with depression for a while now, and my therapist suggested I try talk therapy. I’m not sure if it will help me feel better, but I hope so. Last week we started CBT, and I’m really hoping this time around it makes a difference. I’ve tried medication before, but the side effects were too much for me to handle. Maybe this time, with some lifestyle changes, things will improve.
+
+EXPECTATION:
+Maybe this time, with some lifestyle changes, things will improve"
+c6f838a6-0e02-40a3-9ed4-29be42b3ddb4,anxiety,zeroshot,"I’ve been dealing with generalized anxiety for years, and I’m trying to be optimistic about starting CBT. My therapist thinks it will help me manage my thoughts better, but I’m not sure if it’s enough. Hopefully, this helps me stop feeling so overwhelmed all the time.","Hopefully, this helps me stop feeling so overwhelmed all the time",positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with generalized anxiety for years, and I’m trying to be optimistic about starting CBT. My therapist thinks it will help me manage my thoughts better, but I’m not sure if it’s enough. Hopefully, this helps me stop feeling so overwhelmed all the time.
+
+EXPECTATION:
+Hopefully, this helps me stop feeling so overwhelmed all the time"
+5b544d2b-db9d-44f6-8188-58c2802b624d,mentalhealth,zeroshot,"I started taking sertraline a few weeks ago and I’m hoping it will finally help me manage my panic attacks. My therapist said it might take some time to kick in, but I really need this to work because the constant anxiety is affecting everything. I’ve been trying so many different things, from meditation to herbal supplements, but nothing seems to be helping as much as I hoped. Hopefully, with sertraline, I can start feeling more like myself again.",I’m hoping it will finally help me manage my panic attacks,positive,medium,prospective,personal,synthetic,"POST:
+I started taking sertraline a few weeks ago and I’m hoping it will finally help me manage my panic attacks. My therapist said it might take some time to kick in, but I really need this to work because the constant anxiety is affecting everything. I’ve been trying so many different things, from meditation to herbal supplements, but nothing seems to be helping as much as I hoped. Hopefully, with sertraline, I can start feeling more like myself again.
+
+EXPECTATION:
+I’m hoping it will finally help me manage my panic attacks"
+22e0fa15-13cf-4257-baf0-476b9540ff8c,depression,zeroshot,"I’ve been dealing with depression for a while now, and my therapist suggested I try CBT. Honestly, I’m not sure it will make much of a difference, but I hope so. At this point, I just want something to help me feel less hopeless.","I’m not sure it will make much of a difference, but I hope so",neutral,medium,prospective,personal,synthetic,"POST:
+I’ve been dealing with depression for a while now, and my therapist suggested I try CBT. Honestly, I’m not sure it will make much of a difference, but I hope so. At this point, I just want something to help me feel less hopeless.
+
+EXPECTATION:
+I’m not sure it will make much of a difference, but I hope so"
+7323f04a-83a1-4176-9cad-d616669d5430,pcos,zeroshot,"I’ve been dealing with PCOS for years and have tried several medications, but insulin resistance always seems to be a hurdle. My endocrinologist suggested starting metformin, saying it could help manage my blood sugar levels better. I’m hoping this time things will finally improve, especially since my A1C was higher than usual during my last check-up.",I’m hoping this time things will finally improve,positive,medium,prospective,professional,synthetic,"POST:
+I’ve been dealing with PCOS for years and have tried several medications, but insulin resistance always seems to be a hurdle. My endocrinologist suggested starting metformin, saying it could help manage my blood sugar levels better. I’m hoping this time things will finally improve, especially since my A1C was higher than usual during my last check-up.
+
+EXPECTATION:
+I’m hoping this time things will finally improve"
+4bc5647d-4b78-423b-985c-995ba1525d13,diabetes,zeroshot,"I've been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin and said it would help control my blood sugar levels, but I'm not sure if it will work as well as the previous medication did. Hopefully, this helps me manage better without too many side effects.",I'm not sure if it will work as well as the previous medication did,negative,medium,retrospective,personal,synthetic,"POST:
+I've been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin and said it would help control my blood sugar levels, but I'm not sure if it will work as well as the previous medication did. Hopefully, this helps me manage better without too many side effects.
+
+EXPECTATION:
+I'm not sure if it will work as well as the previous medication did"
+4bc5647d-4b78-423b-985c-995ba1525d13,diabetes,zeroshot,"I've been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin and said it would help control my blood sugar levels, but I'm not sure if it will work as well as the previous medication did. Hopefully, this helps me manage better without too many side effects.","Hopefully, this helps me manage better without too many side effects",positive,low,prospective,not_specified,synthetic,"POST:
+I've been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin and said it would help control my blood sugar levels, but I'm not sure if it will work as well as the previous medication did. Hopefully, this helps me manage better without too many side effects.
+
+EXPECTATION:
+Hopefully, this helps me manage better without too many side effects"
+58873682-9d30-41e5-b1b0-cb236c94026f,ptsd,zeroshot,"I’ve been struggling with flashbacks and nightmares since my service days, so I started EMDR therapy. I really hope it helps me process those memories without feeling overwhelmed by them anymore. My therapist says it should reduce the intensity of these symptoms over time, but we’ll see how it goes.",I really hope it helps me process those memories without feeling overwhelmed by them anymore,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with flashbacks and nightmares since my service days, so I started EMDR therapy. I really hope it helps me process those memories without feeling overwhelmed by them anymore. My therapist says it should reduce the intensity of these symptoms over time, but we’ll see how it goes.
+
+EXPECTATION:
+I really hope it helps me process those memories without feeling overwhelmed by them anymore"
+58873682-9d30-41e5-b1b0-cb236c94026f,ptsd,zeroshot,"I’ve been struggling with flashbacks and nightmares since my service days, so I started EMDR therapy. I really hope it helps me process those memories without feeling overwhelmed by them anymore. My therapist says it should reduce the intensity of these symptoms over time, but we’ll see how it goes.","My therapist says it should reduce the intensity of these symptoms over time, but we’ll see how it goes",positive,low,prospective,professional,synthetic,"POST:
+I’ve been struggling with flashbacks and nightmares since my service days, so I started EMDR therapy. I really hope it helps me process those memories without feeling overwhelmed by them anymore. My therapist says it should reduce the intensity of these symptoms over time, but we’ll see how it goes.
+
+EXPECTATION:
+My therapist says it should reduce the intensity of these symptoms over time, but we’ll see how it goes"
+48c68933-74e2-4af5-a273-409e933764f3,diabetes,zeroshot,I’ve been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin and said it should help stabilize my blood sugar levels. I’m really hoping this works because I’ve tried so many different things that didn’t seem to make much of a difference. Fingers crossed!,I’m really hoping this works,positive,high,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with type 2 diabetes for a few years now. My endocrinologist prescribed metformin and said it should help stabilize my blood sugar levels. I’m really hoping this works because I’ve tried so many different things that didn’t seem to make much of a difference. Fingers crossed!
+
+EXPECTATION:
+I’m really hoping this works"
+7bcc58f0-956a-4cf5-b350-fa6af33b828d,bipolarreddit,zeroshot,"I’ve been dealing with bipolar disorder for years and have tried everything from mood stabilizers to talk therapy. My psychiatrist suggested I start taking lamotrigine, hoping it will help stabilize my moods. I’m not sure if it’s going to make a difference, but I really need something that works long-term. Fingers crossed this time around is different.",I’m not sure if it’s going to make a difference,neutral,low,prospective,personal,synthetic,"POST:
+I’ve been dealing with bipolar disorder for years and have tried everything from mood stabilizers to talk therapy. My psychiatrist suggested I start taking lamotrigine, hoping it will help stabilize my moods. I’m not sure if it’s going to make a difference, but I really need something that works long-term. Fingers crossed this time around is different.
+
+EXPECTATION:
+I’m not sure if it’s going to make a difference"
+7bcc58f0-956a-4cf5-b350-fa6af33b828d,bipolarreddit,zeroshot,"I’ve been dealing with bipolar disorder for years and have tried everything from mood stabilizers to talk therapy. My psychiatrist suggested I start taking lamotrigine, hoping it will help stabilize my moods. I’m not sure if it’s going to make a difference, but I really need something that works long-term. Fingers crossed this time around is different.",I really need something that works long-term,positive,high,prospective,self_efficacy,synthetic,"POST:
+I’ve been dealing with bipolar disorder for years and have tried everything from mood stabilizers to talk therapy. My psychiatrist suggested I start taking lamotrigine, hoping it will help stabilize my moods. I’m not sure if it’s going to make a difference, but I really need something that works long-term. Fingers crossed this time around is different.
+
+EXPECTATION:
+I really need something that works long-term"
+56c91def-7e1b-4e7f-a0fa-0b4886b962e0,ptsd,zeroshot,"I've been dealing with PTSD for years, and I’m really hoping that starting exposure therapy will finally help me face my fears. My therapist thinks it will be a game-changer, but I can’t shake this doubt in the back of my mind. Hopefully, after all these years, things will start to look up.",I’m really hoping that starting exposure therapy will finally help me face my fears,positive,medium,prospective,personal,synthetic,"POST:
+I've been dealing with PTSD for years, and I’m really hoping that starting exposure therapy will finally help me face my fears. My therapist thinks it will be a game-changer, but I can’t shake this doubt in the back of my mind. Hopefully, after all these years, things will start to look up.
+
+EXPECTATION:
+I’m really hoping that starting exposure therapy will finally help me face my fears"
+56c91def-7e1b-4e7f-a0fa-0b4886b962e0,ptsd,zeroshot,"I've been dealing with PTSD for years, and I’m really hoping that starting exposure therapy will finally help me face my fears. My therapist thinks it will be a game-changer, but I can’t shake this doubt in the back of my mind. Hopefully, after all these years, things will start to look up.",I can’t shake this doubt in the back of my mind,neutral,low,retrospective,not_specified,synthetic,"POST:
+I've been dealing with PTSD for years, and I’m really hoping that starting exposure therapy will finally help me face my fears. My therapist thinks it will be a game-changer, but I can’t shake this doubt in the back of my mind. Hopefully, after all these years, things will start to look up.
+
+EXPECTATION:
+I can’t shake this doubt in the back of my mind"
+e3c56f7b-b2f0-4e22-b3b8-d894ffd157c8,diabetes,zeroshot,"I've been struggling with type 2 diabetes for a few years now, and my endocrinologist suggested I start taking metformin. I hope it will help control my blood sugar levels better. It's been tough managing my diet and exercise routine on my own, so I really need this to work out. Maybe then I can avoid some of the complications like neuropathy or kidney damage that run in my family.",I hope it will help control my blood sugar levels better,positive,medium,prospective,not_specified,synthetic,"POST:
+I've been struggling with type 2 diabetes for a few years now, and my endocrinologist suggested I start taking metformin. I hope it will help control my blood sugar levels better. It's been tough managing my diet and exercise routine on my own, so I really need this to work out. Maybe then I can avoid some of the complications like neuropathy or kidney damage that run in my family.
+
+EXPECTATION:
+I hope it will help control my blood sugar levels better"
+e3c56f7b-b2f0-4e22-b3b8-d894ffd157c8,diabetes,zeroshot,"I've been struggling with type 2 diabetes for a few years now, and my endocrinologist suggested I start taking metformin. I hope it will help control my blood sugar levels better. It's been tough managing my diet and exercise routine on my own, so I really need this to work out. Maybe then I can avoid some of the complications like neuropathy or kidney damage that run in my family.",Maybe then I can avoid some of the complications like neuropathy or kidney damage that run in my family,negative,low,prospective,social,synthetic,"POST:
+I've been struggling with type 2 diabetes for a few years now, and my endocrinologist suggested I start taking metformin. I hope it will help control my blood sugar levels better. It's been tough managing my diet and exercise routine on my own, so I really need this to work out. Maybe then I can avoid some of the complications like neuropathy or kidney damage that run in my family.
+
+EXPECTATION:
+Maybe then I can avoid some of the complications like neuropathy or kidney damage that run in my family"
+1f36aa2c-9cba-4999-807f-0672ada11cd3,askdocs,zeroshot,"I’ve been struggling with my PCOS and I’m hoping that metformin will help regulate my periods. My doctor prescribed it, but I’m not sure if it’s going to work for me since my symptoms have been so persistent. Hopefully, this helps in the long run.","Hopefully, this helps in the long run",positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with my PCOS and I’m hoping that metformin will help regulate my periods. My doctor prescribed it, but I’m not sure if it’s going to work for me since my symptoms have been so persistent. Hopefully, this helps in the long run.
+
+EXPECTATION:
+Hopefully, this helps in the long run"
+c97403df-f863-42a8-9247-9afae2047119,mentalhealth,zeroshot,"I’ve been struggling with social anxiety for years, and my therapist suggested I try exposure therapy. I really hope it helps me face my fears more confidently in real-life situations. At least this time, I’m not just crossing my fingers—it feels like a concrete step forward after so many failed attempts.",I’m not just crossing my fingers—it feels like a concrete step forward after so many failed attempts,positive,medium,prospective,personal,synthetic,"POST:
+I’ve been struggling with social anxiety for years, and my therapist suggested I try exposure therapy. I really hope it helps me face my fears more confidently in real-life situations. At least this time, I’m not just crossing my fingers—it feels like a concrete step forward after so many failed attempts.
+
+EXPECTATION:
+I’m not just crossing my fingers—it feels like a concrete step forward after so many failed attempts"
+f0099aaa-c0f2-4c45-86b2-ca9047ffb1c5,medical_advice,zeroshot,"I started taking metformin for my type 2 diabetes, and I really hope it helps control my blood sugar levels. My doctor said it might take a few weeks to see results, but I’m worried it won’t work as well as the insulin I’ve been using. Hopefully this helps me manage without feeling so fatigued all the time.",I really hope it helps control my blood sugar levels,positive,high,prospective,not_specified,synthetic,"POST:
+I started taking metformin for my type 2 diabetes, and I really hope it helps control my blood sugar levels. My doctor said it might take a few weeks to see results, but I’m worried it won’t work as well as the insulin I’ve been using. Hopefully this helps me manage without feeling so fatigued all the time.
+
+EXPECTATION:
+I really hope it helps control my blood sugar levels"
+f0099aaa-c0f2-4c45-86b2-ca9047ffb1c5,medical_advice,zeroshot,"I started taking metformin for my type 2 diabetes, and I really hope it helps control my blood sugar levels. My doctor said it might take a few weeks to see results, but I’m worried it won’t work as well as the insulin I’ve been using. Hopefully this helps me manage without feeling so fatigued all the time.",but I’m worried it won’t work as well as the insulin I’ve been using,negative,medium,retrospective,personal,synthetic,"POST:
+I started taking metformin for my type 2 diabetes, and I really hope it helps control my blood sugar levels. My doctor said it might take a few weeks to see results, but I’m worried it won’t work as well as the insulin I’ve been using. Hopefully this helps me manage without feeling so fatigued all the time.
+
+EXPECTATION:
+but I’m worried it won’t work as well as the insulin I’ve been using"
+e210d7d8-9ef9-4545-b724-cd20ab2cc73a,mentalhealth,zeroshot,"I’ve been struggling with my anxiety for years, and I’m finally starting CBT. I really hope it helps me manage my symptoms better than what I tried before. My therapist said it might take time to see results, but I’m willing to give it a chance. Fingers crossed!",I really hope it helps me manage my symptoms better than what I tried before,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with my anxiety for years, and I’m finally starting CBT. I really hope it helps me manage my symptoms better than what I tried before. My therapist said it might take time to see results, but I’m willing to give it a chance. Fingers crossed!
+
+EXPECTATION:
+I really hope it helps me manage my symptoms better than what I tried before"
+e7824cee-5502-4c08-bdb7-f300eea84047,anxiety,zeroshot,"I’ve been dealing with generalized anxiety for years, and I’m finally starting CBT. I really hope it helps me manage my panic attacks better. My therapist said it could take time, but I just want to feel more in control of my thoughts and fears. Fingers crossed this works out well for me.",I really hope it helps me manage my panic attacks better,positive,high,prospective,not_specified,synthetic,"POST:
+I’ve been dealing with generalized anxiety for years, and I’m finally starting CBT. I really hope it helps me manage my panic attacks better. My therapist said it could take time, but I just want to feel more in control of my thoughts and fears. Fingers crossed this works out well for me.
+
+EXPECTATION:
+I really hope it helps me manage my panic attacks better"
+a4129334-2777-4f29-9909-fa5025d86424,pcos,zeroshot,"I’ve been struggling with PCOS for years and my endocrinologist prescribed metformin to help regulate my periods. I really hope it starts working soon, but I’m not sure if it will make a difference. My last cycle was so bad that I missed work, and I just want to get back on track.",I really hope it starts working soon,positive,medium,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with PCOS for years and my endocrinologist prescribed metformin to help regulate my periods. I really hope it starts working soon, but I’m not sure if it will make a difference. My last cycle was so bad that I missed work, and I just want to get back on track.
+
+EXPECTATION:
+I really hope it starts working soon"
+a4129334-2777-4f29-9909-fa5025d86424,pcos,zeroshot,"I’ve been struggling with PCOS for years and my endocrinologist prescribed metformin to help regulate my periods. I really hope it starts working soon, but I’m not sure if it will make a difference. My last cycle was so bad that I missed work, and I just want to get back on track.",but I’m not sure if it will make a difference,neutral,low,prospective,not_specified,synthetic,"POST:
+I’ve been struggling with PCOS for years and my endocrinologist prescribed metformin to help regulate my periods. I really hope it starts working soon, but I’m not sure if it will make a difference. My last cycle was so bad that I missed work, and I just want to get back on track.
+
+EXPECTATION:
+but I’m not sure if it will make a difference"
+349d9e52-df9a-4c41-9b87-b62a1d6998a9,chronicillness,zeroshot,"I started insulin therapy for my type 2 diabetes a few weeks ago, and I really hope it helps stabilize my blood sugar levels. My A1C was a bit high last month, so I’m worried about how this will impact me in the long run. Fingers crossed that things improve soon.",I really hope it helps stabilize my blood sugar levels,positive,high,prospective,not_specified,synthetic,"POST:
+I started insulin therapy for my type 2 diabetes a few weeks ago, and I really hope it helps stabilize my blood sugar levels. My A1C was a bit high last month, so I’m worried about how this will impact me in the long run. Fingers crossed that things improve soon.
+
+EXPECTATION:
+I really hope it helps stabilize my blood sugar levels"
+349d9e52-df9a-4c41-9b87-b62a1d6998a9,chronicillness,zeroshot,"I started insulin therapy for my type 2 diabetes a few weeks ago, and I really hope it helps stabilize my blood sugar levels. My A1C was a bit high last month, so I’m worried about how this will impact me in the long run. Fingers crossed that things improve soon.","My A1C was a bit high last month, so I’m worried about how this will impact me in the long run",negative,medium,retrospective,not_specified,synthetic,"POST:
+I started insulin therapy for my type 2 diabetes a few weeks ago, and I really hope it helps stabilize my blood sugar levels. My A1C was a bit high last month, so I’m worried about how this will impact me in the long run. Fingers crossed that things improve soon.
+
+EXPECTATION:
+My A1C was a bit high last month, so I’m worried about how this will impact me in the long run"
+691142ba-cd62-4810-b9ee-3070a17d1bac,mentalhealth,zeroshot,"I started taking sertraline a few weeks ago, and I’m not sure if it will help with my anxiety. My therapist said it might take some time to see results, but I really hope it works. I’ve been feeling pretty hopeless lately, so any improvement would be a relief.",I’m not sure if it will help with my anxiety,neutral,low,prospective,not_specified,synthetic,"POST:
+I started taking sertraline a few weeks ago, and I’m not sure if it will help with my anxiety. My therapist said it might take some time to see results, but I really hope it works. I’ve been feeling pretty hopeless lately, so any improvement would be a relief.
+
+EXPECTATION:
+I’m not sure if it will help with my anxiety"
+691142ba-cd62-4810-b9ee-3070a17d1bac,mentalhealth,zeroshot,"I started taking sertraline a few weeks ago, and I’m not sure if it will help with my anxiety. My therapist said it might take some time to see results, but I really hope it works. I’ve been feeling pretty hopeless lately, so any improvement would be a relief.",I really hope it works,positive,high,prospective,not_specified,synthetic,"POST:
+I started taking sertraline a few weeks ago, and I’m not sure if it will help with my anxiety. My therapist said it might take some time to see results, but I really hope it works. I’ve been feeling pretty hopeless lately, so any improvement would be a relief.
+
+EXPECTATION:
+I really hope it works"
