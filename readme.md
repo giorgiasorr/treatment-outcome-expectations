@@ -79,7 +79,7 @@ Re-running preprocessing or the prompting-strategy comparison for the original r
 
 ## License
 
-The source code is licensed under the [MIT License](LICENSE). This licence does not cover the thesis PDF or the datasets.
+The [MIT License](LICENSE) applies only to the source code in this repository.
 
 ## Author
 
