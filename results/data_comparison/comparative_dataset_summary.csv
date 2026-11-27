@@ -1,0 +1,5 @@
+﻿dataset,status,posts,expectation_instances,mean_expectations_per_post,median_expectations_per_post,posts_with_one_expectation,posts_with_multiple_expectations,percentage_posts_with_multiple_expectations
+Synthetic training,final,691,888,1.2850940665701882,1.0,494,197,28.509406657018815
+Synthetic validation,final,154,200,1.2987012987012987,1.0,108,46,29.87012987012987
+Synthetic gold test,final,149,243,1.6308724832214765,2.0,64,85,57.04697986577181
+Real-world evaluation,final,131,145,1.1068702290076335,1.0,117,14,10.687022900763358

@@ -1,0 +1,2 @@
+﻿exact_matches,wrong_spans,false_positive_expectations,missed_expectations,ambiguous_cases_excluded,evaluated_llm_extractions,evaluated_gold_expectations,strict_false_positives,strict_false_negatives,exact_span_precision,exact_span_recall,exact_span_f1,expectation_detection_precision,expectation_detection_recall,expectation_detection_f1
+169,5,19,69,0,193,243,24,74,0.8756476683937824,0.6954732510288066,0.7752293577981652,0.9015544041450777,0.7160493827160493,0.7981651376146789

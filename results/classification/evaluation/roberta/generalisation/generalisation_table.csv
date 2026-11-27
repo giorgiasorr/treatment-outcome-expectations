@@ -1,0 +1,5 @@
+task,synthetic_macro_f1,real_macro_f1,delta_f1
+outcome_type,0.7483,0.5663,-0.182
+certainty,0.6138,0.3659,-0.2479
+temporal,0.5871,0.409,-0.1781
+source,0.5487,0.2851,-0.2636
