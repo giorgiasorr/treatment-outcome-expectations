@@ -77,6 +77,10 @@ This command uses the released synthetic files and writes its outputs separately
 
 Re-running preprocessing or the prompting-strategy comparison for the original run requires the raw generation files. Re-running the real-world evaluation requires the withheld data.
 
+## License
+
+The source code is licensed under the [MIT License](LICENSE). This licence does not cover the thesis PDF or the datasets.
+
 ## Author
 
 **Giorgia Sorrentino**
